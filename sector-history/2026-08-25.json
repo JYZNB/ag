@@ -6087,7 +6087,7 @@
   "forecastPerformance": {
     "version": "sector-forecast-performance-v1",
     "signalDate": "2026-08-25",
-    "asOf": "2026-08-25",
+    "asOf": "2026-12-07",
     "measurement": "收盘档案端点收益；缺少目标日价格时不补算",
     "horizons": [
       1,
@@ -6105,19 +6105,26 @@
         "role": "板块内优先复核",
         "referencePrice": 9.72,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.235597
+        },
+        "drawdowns": {
+          "1": -0.235597
+        },
+        "maxUp": {
+          "1": -0.235597
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-23.56%。"
       },
       {
         "code": "002474",
@@ -6128,19 +6135,26 @@
         "role": "板块内跟踪",
         "referencePrice": 6.23,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.096308
+        },
+        "drawdowns": {
+          "1": -0.096308
+        },
+        "maxUp": {
+          "1": -0.096308
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-9.63%。"
       },
       {
         "code": "002642",
@@ -6151,19 +6165,26 @@
         "role": "板块内跟踪",
         "referencePrice": 7.26,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": 0.896694
+        },
+        "drawdowns": {
+          "1": 0.896694
+        },
+        "maxUp": {
+          "1": 0.896694
+        },
+        "reviewStatus": "已验证正收益",
+        "reviewNote": "已记录后 1 个收盘档案：89.67%。"
       },
       {
         "code": "600178",
@@ -6174,19 +6195,26 @@
         "role": "板块内优先复核",
         "referencePrice": 9.55,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.158115
+        },
+        "drawdowns": {
+          "1": -0.158115
+        },
+        "maxUp": {
+          "1": -0.158115
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-15.81%。"
       },
       {
         "code": "600841",
@@ -6197,19 +6225,26 @@
         "role": "板块内跟踪",
         "referencePrice": 5.7,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.205263
+        },
+        "drawdowns": {
+          "1": -0.205263
+        },
+        "maxUp": {
+          "1": -0.205263
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-20.53%。"
       },
       {
         "code": "600148",
@@ -6220,19 +6255,26 @@
         "role": "板块内跟踪",
         "referencePrice": 15.73,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.18754
+        },
+        "drawdowns": {
+          "1": -0.18754
+        },
+        "maxUp": {
+          "1": -0.18754
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-18.75%。"
       },
       {
         "code": "002107",
@@ -6243,19 +6285,26 @@
         "role": "板块内优先复核",
         "referencePrice": 6.32,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.172468
+        },
+        "drawdowns": {
+          "1": -0.172468
+        },
+        "maxUp": {
+          "1": -0.172468
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-17.25%。"
       },
       {
         "code": "002728",
@@ -6266,19 +6315,26 @@
         "role": "板块内跟踪",
         "referencePrice": 8.92,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.122197
+        },
+        "drawdowns": {
+          "1": -0.122197
+        },
+        "maxUp": {
+          "1": -0.122197
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-12.22%。"
       },
       {
         "code": "600351",
@@ -6289,19 +6345,26 @@
         "role": "板块内跟踪",
         "referencePrice": 7.0,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.154286
+        },
+        "drawdowns": {
+          "1": -0.154286
+        },
+        "maxUp": {
+          "1": -0.154286
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-15.43%。"
       },
       {
         "code": "600683",
@@ -6312,19 +6375,26 @@
         "role": "板块内优先复核",
         "referencePrice": 10.19,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.361138
+        },
+        "drawdowns": {
+          "1": -0.361138
+        },
+        "maxUp": {
+          "1": -0.361138
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-36.11%。"
       },
       {
         "code": "000042",
@@ -6335,19 +6405,26 @@
         "role": "板块内跟踪",
         "referencePrice": 8.44,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.278436
+        },
+        "drawdowns": {
+          "1": -0.278436
+        },
+        "maxUp": {
+          "1": -0.278436
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-27.84%。"
       },
       {
         "code": "600692",
@@ -6358,19 +6435,26 @@
         "role": "板块内跟踪",
         "referencePrice": 6.49,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.22188
+        },
+        "drawdowns": {
+          "1": -0.22188
+        },
+        "maxUp": {
+          "1": -0.22188
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-22.19%。"
       },
       {
         "code": "000788",
@@ -6381,19 +6465,26 @@
         "role": "板块内优先复核",
         "referencePrice": 5.7,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.121053
+        },
+        "drawdowns": {
+          "1": -0.121053
+        },
+        "maxUp": {
+          "1": -0.121053
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-12.11%。"
       },
       {
         "code": "002793",
@@ -6404,19 +6495,26 @@
         "role": "板块内跟踪",
         "referencePrice": 4.83,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.279503
+        },
+        "drawdowns": {
+          "1": -0.279503
+        },
+        "maxUp": {
+          "1": -0.279503
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-27.95%。"
       },
       {
         "code": "603669",
@@ -6427,19 +6525,26 @@
         "role": "板块内跟踪",
         "referencePrice": 5.6,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.248214
+        },
+        "drawdowns": {
+          "1": -0.248214
+        },
+        "maxUp": {
+          "1": -0.248214
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-24.82%。"
       },
       {
         "code": "000715",
@@ -6450,19 +6555,26 @@
         "role": "板块内优先复核",
         "referencePrice": 5.34,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.104869
+        },
+        "drawdowns": {
+          "1": -0.104869
+        },
+        "maxUp": {
+          "1": -0.104869
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-10.49%。"
       },
       {
         "code": "600865",
@@ -6473,19 +6585,26 @@
         "role": "板块内跟踪",
         "referencePrice": 8.79,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": 0.03413
+        },
+        "drawdowns": {
+          "1": 0.03413
+        },
+        "maxUp": {
+          "1": 0.03413
+        },
+        "reviewStatus": "已验证正收益",
+        "reviewNote": "已记录后 1 个收盘档案：3.41%。"
       },
       {
         "code": "000501",
@@ -6496,19 +6615,26 @@
         "role": "板块内跟踪",
         "referencePrice": 7.27,
         "signalDate": "2026-08-25",
-        "availableHorizonDays": [],
+        "availableHorizonDays": [
+          1
+        ],
         "pendingHorizonDays": [
-          1,
           3,
           5,
           10
         ],
         "missingHorizonDays": [],
-        "returns": {},
-        "drawdowns": {},
-        "maxUp": {},
-        "reviewStatus": "等待后验",
-        "reviewNote": "等待第 1 个后续收盘档案。"
+        "returns": {
+          "1": -0.149931
+        },
+        "drawdowns": {
+          "1": -0.149931
+        },
+        "maxUp": {
+          "1": -0.149931
+        },
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 1 个收盘档案：-14.99%。"
       }
     ]
   }
