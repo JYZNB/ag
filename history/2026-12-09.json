@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:29:16+08:00",
+  "generatedAt": "2026-12-09T09:42:34+08:00",
   "latestDate": "2026-12-09",
   "modelName": "swing_quality_v31_clean_sizing_tilt_035_target_108",
   "formalVersion": "正式模型 V31",
@@ -12869,8 +12869,8 @@
   },
   "intradayQuote": {
     "version": "intraday_quote_v1",
-    "capturedAt": "2026-12-09T09:29:16+08:00",
-    "phase": "集合竞价 09:25",
+    "capturedAt": "2026-12-09T09:42:34+08:00",
+    "phase": "开盘15分钟 09:45",
     "source": "tushare_rt",
     "candidateCodeCount": 36,
     "requestedCodeCount": 38,
@@ -12879,14 +12879,14 @@
     "brokerHoldingsNotice": "券商持仓核验不是当日记录；请以已登录券商页面为准。",
     "quotes": {}
   },
-  "phase": "集合竞价 09:25",
-  "publicSnapshotBuiltAt": "2026-12-09T09:29:24+08:00",
+  "phase": "开盘15分钟 09:45",
+  "publicSnapshotBuiltAt": "2026-12-09T09:42:41+08:00",
   "unifiedSwingModel": {
     "modelName": "磐石融合研究模型",
     "researchState": "每日板块强度已更新；历史模型作为验证层",
     "productionReady": false,
     "latestDate": "2026-12-09",
-    "generatedAt": "2026-12-09T09:29:16+08:00",
+    "generatedAt": "2026-12-09T09:42:34+08:00",
     "horizonDays": [
       15,
       45
@@ -13852,191 +13852,191 @@
     ],
     "candidates": [
       {
-        "code": "002775",
-        "name": "文科股份",
-        "sector": "园林工程",
+        "code": "603320",
+        "name": "迪贝电气",
+        "sector": "电机制造",
         "close": null,
-        "live_price": 2.39,
-        "live_pct": 0.8439,
-        "quote_trade_time": "2026-12-09T09:25:00+08:00",
+        "live_price": 15.35,
+        "live_pct": 8.0986,
+        "quote_trade_time": "2026-12-09T09:42:37+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 1,
         "model_status": "WATCH",
-        "model_reason": "园林工程：上涨广度 50%；强势股 1 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 2.35,
-        "entry_high": 2.43,
-        "risk_line": 2.27,
+        "model_reason": "电机制造：上涨广度 84%；强势股 4 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 15.12,
+        "entry_high": 15.58,
+        "risk_line": 14.58,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": -0.121951,
-        "ret10": -0.1,
-        "ret20": -0.142857,
-        "ret60": -0.149606,
-        "sector_strength_tier": 2,
+        "ret5": -0.125918,
+        "ret10": -0.051253,
+        "ret20": -0.140351,
+        "ret60": -0.222222,
+        "sector_strength_tier": 1,
         "sector_rank": 1,
-        "leader_rank": 2,
+        "leader_rank": 1,
         "research_score": 99.0
       },
       {
-        "code": "601998",
-        "name": "中信银行",
-        "sector": "股份制银行",
+        "code": "003029",
+        "name": "吉大正元",
+        "sector": "基础软件",
         "close": null,
-        "live_price": 9.32,
-        "live_pct": 0.7568,
-        "quote_trade_time": "2026-12-09T09:28:51+08:00",
+        "live_price": 24.61,
+        "live_pct": 5.9862,
+        "quote_trade_time": "2026-12-09T09:42:36+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 1,
         "model_status": "WATCH",
-        "model_reason": "股份制银行：上涨广度 86%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 9.18,
-        "entry_high": 9.46,
-        "risk_line": 8.85,
+        "model_reason": "基础软件：上涨广度 88%；强势股 2 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 24.24,
+        "entry_high": 24.98,
+        "risk_line": 23.38,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": 0.02289,
-        "ret10": 0.002805,
-        "ret20": -0.064136,
-        "ret60": -0.126984,
-        "sector_strength_tier": 2,
+        "ret5": 0.001845,
+        "ret10": 0.021317,
+        "ret20": -0.072323,
+        "ret60": -0.237716,
+        "sector_strength_tier": 1,
         "sector_rank": 2,
         "leader_rank": 1,
         "research_score": 98.0
       },
       {
-        "code": "603138",
-        "name": "海量数据",
-        "sector": "基础软件",
+        "code": "605108",
+        "name": "同庆楼",
+        "sector": "餐饮",
         "close": null,
-        "live_price": 13.9,
-        "live_pct": 1.534,
-        "quote_trade_time": "2026-12-09T09:29:06+08:00",
+        "live_price": 11.8,
+        "live_pct": 3.5088,
+        "quote_trade_time": "2026-12-09T09:42:37+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 1,
         "model_status": "WATCH",
-        "model_reason": "基础软件：上涨广度 62%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 13.69,
-        "entry_high": 14.11,
-        "risk_line": 13.21,
+        "model_reason": "餐饮：上涨广度 67%；强势股 2 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 11.62,
+        "entry_high": 11.98,
+        "risk_line": 11.21,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": -0.021645,
-        "ret10": -0.030736,
-        "ret20": -0.170642,
-        "ret60": -0.335945,
-        "sector_strength_tier": 2,
+        "ret5": -0.018425,
+        "ret10": 0.022688,
+        "ret20": -0.066879,
+        "ret60": -0.290127,
+        "sector_strength_tier": 1,
         "sector_rank": 3,
-        "leader_rank": 1,
+        "leader_rank": 2,
         "research_score": 97.0
       },
       {
-        "code": "601838",
-        "name": "成都银行",
-        "sector": "城商行",
+        "code": "603040",
+        "name": "新坐标",
+        "sector": "底盘与发动机系统",
         "close": null,
-        "live_price": 21.39,
-        "live_pct": 0.8011,
-        "quote_trade_time": "2026-12-09T09:29:03+08:00",
+        "live_price": 47.23,
+        "live_pct": 7.8311,
+        "quote_trade_time": "2026-12-09T09:42:35+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 2,
         "model_status": "WATCH",
-        "model_reason": "城商行：上涨广度 60%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 21.07,
-        "entry_high": 21.71,
-        "risk_line": 20.32,
+        "model_reason": "底盘与发动机系统：上涨广度 74%；强势股 6 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "entry_low": 46.52,
+        "entry_high": 47.94,
+        "risk_line": 44.87,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": 0.03317,
-        "ret10": 0.057906,
-        "ret20": -0.038462,
-        "ret60": 0.102728,
+        "ret5": -0.110305,
+        "ret10": 0.023584,
+        "ret20": -0.255629,
+        "ret60": -0.201102,
         "sector_strength_tier": 2,
         "sector_rank": 4,
         "leader_rank": 1,
         "research_score": 96.0
       },
       {
-        "code": "603955",
-        "name": "灵动股份",
-        "sector": "园林工程",
+        "code": "600592",
+        "name": "龙溪股份",
+        "sector": "机械基础件",
         "close": null,
-        "live_price": 29.56,
-        "live_pct": 0.5784,
-        "quote_trade_time": "2026-12-09T09:28:59+08:00",
+        "live_price": 15.18,
+        "live_pct": 4.6897,
+        "quote_trade_time": "2026-12-09T09:42:36+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 2,
         "model_status": "WATCH",
-        "model_reason": "园林工程：上涨广度 50%；强势股 1 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 29.12,
-        "entry_high": 30.0,
-        "risk_line": 28.08,
+        "model_reason": "机械基础件：上涨广度 73%；强势股 6 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "entry_low": 14.95,
+        "entry_high": 15.41,
+        "risk_line": 14.42,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": -0.054121,
-        "ret10": -0.042232,
-        "ret20": -0.174968,
-        "ret60": -0.253819,
+        "ret5": -0.097395,
+        "ret10": 0.061269,
+        "ret20": -0.113346,
+        "ret60": -0.278632,
         "sector_strength_tier": 2,
-        "sector_rank": 1,
-        "leader_rank": 3,
+        "sector_rank": 5,
+        "leader_rank": 2,
         "research_score": 95.0
       },
       {
-        "code": "600036",
-        "name": "招商银行",
-        "sector": "股份制银行",
+        "code": "600580",
+        "name": "卧龙电驱",
+        "sector": "电机制造",
         "close": null,
-        "live_price": 42.48,
-        "live_pct": 0.4968,
-        "quote_trade_time": "2026-12-09T09:28:57+08:00",
+        "live_price": 23.24,
+        "live_pct": 6.5566,
+        "quote_trade_time": "2026-12-09T09:42:33+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 2,
         "model_status": "WATCH",
-        "model_reason": "股份制银行：上涨广度 86%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 41.84,
-        "entry_high": 43.12,
-        "risk_line": 40.36,
+        "model_reason": "电机制造：上涨广度 84%；强势股 4 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 22.89,
+        "entry_high": 23.59,
+        "risk_line": 22.08,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": 0.001358,
-        "ret10": 0.024444,
-        "ret20": -0.047767,
-        "ret60": -0.053874,
-        "sector_strength_tier": 2,
-        "sector_rank": 2,
+        "ret5": -0.099063,
+        "ret10": 0.05519,
+        "ret20": -0.033879,
+        "ret60": -0.114241,
+        "sector_strength_tier": 1,
+        "sector_rank": 1,
         "leader_rank": 2,
         "research_score": 94.0
       },
       {
-        "code": "600000",
-        "name": "浦发银行",
-        "sector": "股份制银行",
+        "code": "603370",
+        "name": "华新精科",
+        "sector": "电机制造",
         "close": null,
-        "live_price": 10.32,
-        "live_pct": 0.4869,
-        "quote_trade_time": "2026-12-09T09:29:14+08:00",
+        "live_price": 24.0,
+        "live_pct": 5.6803,
+        "quote_trade_time": "2026-12-09T09:42:37+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 2,
         "model_status": "WATCH",
-        "model_reason": "股份制银行：上涨广度 86%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 10.17,
-        "entry_high": 10.47,
-        "risk_line": 9.8,
+        "model_reason": "电机制造：上涨广度 84%；强势股 4 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 23.64,
+        "entry_high": 24.36,
+        "risk_line": 22.8,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
-        "ret5": 0.042578,
-        "ret10": 0.034247,
-        "ret20": -0.051309,
-        "ret60": -0.081136,
-        "sector_strength_tier": 2,
-        "sector_rank": 2,
+        "ret5": -0.114159,
+        "ret10": -0.049341,
+        "ret20": -0.197776,
+        "ret60": -0.230193,
+        "sector_strength_tier": 1,
+        "sector_rank": 1,
         "leader_rank": 3,
         "research_score": 93.0
       },
@@ -14045,16 +14045,16 @@
         "name": "天融信",
         "sector": "基础软件",
         "close": null,
-        "live_price": 6.56,
-        "live_pct": 1.2346,
-        "quote_trade_time": "2026-12-09T09:25:00+08:00",
+        "live_price": 6.72,
+        "live_pct": 3.7037,
+        "quote_trade_time": "2026-12-09T09:42:36+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 2,
         "model_status": "WATCH",
-        "model_reason": "基础软件：上涨广度 62%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 6.46,
-        "entry_high": 6.66,
-        "risk_line": 6.23,
+        "model_reason": "基础软件：上涨广度 88%；强势股 2 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 6.62,
+        "entry_high": 6.82,
+        "risk_line": 6.38,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
@@ -14062,8 +14062,8 @@
         "ret10": 0.032143,
         "ret20": -0.041459,
         "ret60": -0.229333,
-        "sector_strength_tier": 2,
-        "sector_rank": 3,
+        "sector_strength_tier": 1,
+        "sector_rank": 2,
         "leader_rank": 2,
         "research_score": 92.0
       },
@@ -14072,16 +14072,16 @@
         "name": "启明星辰",
         "sector": "基础软件",
         "close": null,
-        "live_price": 15.16,
-        "live_pct": 0.8649,
-        "quote_trade_time": "2026-12-09T09:25:00+08:00",
+        "live_price": 15.35,
+        "live_pct": 2.1291,
+        "quote_trade_time": "2026-12-09T09:42:33+08:00",
         "quote_source": "新浪财经公开行情（非L2）",
         "research_tier": 2,
         "model_status": "WATCH",
-        "model_reason": "基础软件：上涨广度 62%；强势股 0 只。；下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "entry_low": 14.93,
-        "entry_high": 15.39,
-        "risk_line": 14.4,
+        "model_reason": "基础软件：上涨广度 88%；强势股 2 只。；下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "entry_low": 15.12,
+        "entry_high": 15.58,
+        "risk_line": 14.58,
         "target1": null,
         "research_horizon": "下一交易日强度复核",
         "historyAsOf": "2026-07-10",
@@ -14089,8 +14089,8 @@
         "ret10": 0.065287,
         "ret20": 0.038014,
         "ret60": -0.061711,
-        "sector_strength_tier": 2,
-        "sector_rank": 3,
+        "sector_strength_tier": 1,
+        "sector_rank": 2,
         "leader_rank": 3,
         "research_score": 91.0
       }
@@ -14108,3452 +14108,3242 @@
   "dailySectorResearch": {
     "version": "daily-sector-strength-v1",
     "asOf": "2026-12-09",
-    "capturedAt": "2026-12-09T09:29:16+08:00",
-    "quoteTradeTime": "2026-12-09T09:29:20+08:00",
+    "capturedAt": "2026-12-09T09:42:34+08:00",
+    "quoteTradeTime": "2026-12-09T09:42:38+08:00",
     "quoteSource": "新浪财经公开行情（非L2）",
-    "quoteCount": 2744,
+    "quoteCount": 2748,
     "state": "已生成当日强势板块档案",
     "market": {
-      "mainboardQuoteCount": 2744,
-      "upRatio": 0.1622,
-      "medianPct": -0.3719,
-      "strongCount": 30,
-      "limitLikeCount": 6
+      "mainboardQuoteCount": 2748,
+      "upRatio": 0.2471,
+      "medianPct": -0.6098,
+      "strongCount": 88,
+      "limitLikeCount": 19
     },
     "sectors": [
       {
-        "sector": "园林工程",
-        "stockCount": 6,
-        "upCount": 3,
-        "upRatio": 0.5,
-        "strongCount": 1,
-        "limitLikeCount": 1,
-        "medianPct": 0.2892,
-        "averagePct": 1.6803,
-        "amount": 19168179.0,
-        "leaders": [
-          {
-            "code": "603316",
-            "name": "诚邦股份",
-            "price": 11.33,
-            "pct": 10.0,
-            "tradeTime": "2026-12-09T09:28:54+08:00"
-          },
-          {
-            "code": "002775",
-            "name": "文科股份",
-            "price": 2.39,
-            "pct": 0.8439,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603955",
-            "name": "灵动股份",
-            "price": 29.56,
-            "pct": 0.5784,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "603316",
-            "name": "诚邦股份",
-            "price": 11.33,
-            "pct": 10.0,
-            "amount": 16084068.0,
-            "tradeTime": "2026-12-09T09:28:54+08:00"
-          },
-          {
-            "code": "002775",
-            "name": "文科股份",
-            "price": 2.39,
-            "pct": 0.8439,
-            "amount": 249994.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603955",
-            "name": "灵动股份",
-            "price": 29.56,
-            "pct": 0.5784,
-            "amount": 1285860.0,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
-          },
-          {
-            "code": "605303",
-            "name": "园林股份",
-            "price": 18.01,
-            "pct": 0.0,
-            "amount": 217921.0,
-            "tradeTime": "2026-12-09T09:29:14+08:00"
-          },
-          {
-            "code": "002200",
-            "name": "交投生态",
-            "price": 5.25,
-            "pct": 0.0,
-            "amount": 142800.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603007",
-            "name": "顺景科技",
-            "price": 3.68,
-            "pct": -1.3405,
-            "amount": 1187536.0,
-            "tradeTime": "2026-12-09T09:28:54+08:00"
-          }
-        ],
-        "visibleMemberCount": 6,
-        "tier": 2,
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "rank": 1
-      },
-      {
-        "sector": "股份制银行",
-        "stockCount": 7,
-        "upCount": 6,
-        "upRatio": 0.8571,
-        "strongCount": 0,
+        "sector": "电机制造",
+        "stockCount": 19,
+        "upCount": 16,
+        "upRatio": 0.8421,
+        "strongCount": 4,
         "limitLikeCount": 0,
-        "medianPct": 0.2972,
-        "averagePct": 0.3198,
-        "amount": 68717906.0,
+        "medianPct": 1.4502,
+        "averagePct": 2.0645,
+        "amount": 798400341.49,
         "leaders": [
           {
-            "code": "601998",
-            "name": "中信银行",
-            "price": 9.32,
-            "pct": 0.7568,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
+            "code": "603320",
+            "name": "迪贝电气",
+            "price": 15.35,
+            "pct": 8.0986,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "600036",
-            "name": "招商银行",
-            "price": 42.48,
-            "pct": 0.4968,
-            "tradeTime": "2026-12-09T09:28:57+08:00"
+            "code": "600580",
+            "name": "卧龙电驱",
+            "price": 23.24,
+            "pct": 6.5566,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600000",
-            "name": "浦发银行",
-            "price": 10.32,
-            "pct": 0.4869,
-            "tradeTime": "2026-12-09T09:29:14+08:00"
+            "code": "603370",
+            "name": "华新精科",
+            "price": 24.0,
+            "pct": 5.6803,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           }
         ],
         "members": [
           {
-            "code": "601998",
-            "name": "中信银行",
-            "price": 9.32,
-            "pct": 0.7568,
-            "amount": 2936732.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
+            "code": "603320",
+            "name": "迪贝电气",
+            "price": 15.35,
+            "pct": 8.0986,
+            "amount": 36896202.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "600036",
-            "name": "招商银行",
-            "price": 42.48,
-            "pct": 0.4968,
-            "amount": 38988144.0,
-            "tradeTime": "2026-12-09T09:28:57+08:00"
+            "code": "600580",
+            "name": "卧龙电驱",
+            "price": 23.24,
+            "pct": 6.5566,
+            "amount": 222773760.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600000",
-            "name": "浦发银行",
-            "price": 10.32,
-            "pct": 0.4869,
-            "amount": 4853496.0,
-            "tradeTime": "2026-12-09T09:29:14+08:00"
+            "code": "603370",
+            "name": "华新精科",
+            "price": 24.0,
+            "pct": 5.6803,
+            "amount": 54796846.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "600015",
-            "name": "华夏银行",
-            "price": 6.75,
-            "pct": 0.2972,
-            "amount": 3378375.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
+            "code": "002196",
+            "name": "方正电机",
+            "price": 8.74,
+            "pct": 3.432,
+            "amount": 40775911.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600016",
-            "name": "民生银行",
-            "price": 3.43,
-            "pct": 0.2924,
-            "amount": 4673375.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
+            "code": "002249",
+            "name": "大洋电机",
+            "price": 6.49,
+            "pct": 2.5276,
+            "amount": 65112835.49,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601166",
-            "name": "兴业银行",
-            "price": 19.38,
-            "pct": 0.155,
-            "amount": 8907048.0,
-            "tradeTime": "2026-12-09T09:28:52+08:00"
+            "code": "603728",
+            "name": "鸣志电器",
+            "price": 52.91,
+            "pct": 2.3998,
+            "amount": 72738788.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "000001",
-            "name": "平安银行",
-            "price": 12.16,
-            "pct": -0.2461,
-            "amount": 4980736.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603819",
+            "name": "神力股份",
+            "price": 12.99,
+            "pct": 2.3641,
+            "amount": 30799905.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "002801",
+            "name": "微光股份",
+            "price": 24.43,
+            "pct": 2.0042,
+            "amount": 5328412.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002892",
+            "name": "科力尔",
+            "price": 8.96,
+            "pct": 1.4723,
+            "amount": 15016519.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603988",
+            "name": "中电电机",
+            "price": 16.09,
+            "pct": 1.4502,
+            "amount": 20728810.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "603489",
+            "name": "八方股份",
+            "price": 22.7,
+            "pct": 1.3845,
+            "amount": 5923846.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "003021",
+            "name": "兆威机电",
+            "price": 91.08,
+            "pct": 1.1775,
+            "amount": 162531348.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002576",
+            "name": "通达动力",
+            "price": 12.79,
+            "pct": 1.1067,
+            "amount": 3844721.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002823",
+            "name": "凯中精密",
+            "price": 10.98,
+            "pct": 0.8264,
+            "amount": 9634252.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603350",
+            "name": "安乃达",
+            "price": 23.73,
+            "pct": 0.7643,
+            "amount": 2244215.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "603344",
+            "name": "星德胜",
+            "price": 17.76,
+            "pct": 0.6232,
+            "amount": 4685247.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "000922",
+            "name": "佳电股份",
+            "price": 9.54,
+            "pct": -0.1047,
+            "amount": 10690643.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600416",
+            "name": "湘电股份",
+            "price": 7.17,
+            "pct": -0.5548,
+            "amount": 14937845.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603109",
+            "name": "神驰机电",
+            "price": 16.8,
+            "pct": -1.9837,
+            "amount": 18940236.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           }
         ],
-        "visibleMemberCount": 7,
-        "tier": 2,
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "rank": 2
+        "visibleMemberCount": 19,
+        "tier": 1,
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "rank": 1
       },
       {
         "sector": "基础软件",
         "stockCount": 8,
-        "upCount": 5,
-        "upRatio": 0.625,
-        "strongCount": 0,
+        "upCount": 7,
+        "upRatio": 0.875,
+        "strongCount": 2,
         "limitLikeCount": 0,
-        "medianPct": 0.4554,
-        "averagePct": -0.1737,
-        "amount": 106671462.0,
+        "medianPct": 1.8439,
+        "averagePct": 1.9753,
+        "amount": 2067953790.67,
         "leaders": [
           {
-            "code": "603138",
-            "name": "海量数据",
-            "price": 13.9,
-            "pct": 1.534,
-            "tradeTime": "2026-12-09T09:29:06+08:00"
+            "code": "003029",
+            "name": "吉大正元",
+            "price": 24.61,
+            "pct": 5.9862,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "002212",
             "name": "天融信",
-            "price": 6.56,
-            "pct": 1.2346,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 6.72,
+            "pct": 3.7037,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "002439",
             "name": "启明星辰",
-            "price": 15.16,
-            "pct": 0.8649,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 15.35,
+            "pct": 2.1291,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           }
         ],
         "members": [
           {
-            "code": "603138",
-            "name": "海量数据",
-            "price": 13.9,
-            "pct": 1.534,
-            "amount": 2647950.0,
-            "tradeTime": "2026-12-09T09:29:06+08:00"
+            "code": "003029",
+            "name": "吉大正元",
+            "price": 24.61,
+            "pct": 5.9862,
+            "amount": 589072229.36,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "002212",
             "name": "天融信",
-            "price": 6.56,
-            "pct": 1.2346,
-            "amount": 8583104.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 6.72,
+            "pct": 3.7037,
+            "amount": 346040510.86,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "002439",
             "name": "启明星辰",
-            "price": 15.16,
-            "pct": 0.8649,
-            "amount": 12259892.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 15.35,
+            "pct": 2.1291,
+            "amount": 250907486.45,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
             "code": "601360",
             "name": "三六零",
-            "price": 8.31,
-            "pct": 0.4837,
-            "amount": 5844423.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
+            "price": 8.43,
+            "pct": 1.9347,
+            "amount": 269356661.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "603039",
-            "name": "泛微网络",
-            "price": 32.91,
-            "pct": 0.4272,
-            "amount": 1796886.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "603138",
+            "name": "海量数据",
+            "price": 13.93,
+            "pct": 1.7531,
+            "amount": 54656629.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
             "code": "002279",
             "name": "久其软件",
-            "price": 5.78,
-            "pct": 0.0,
-            "amount": 989536.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 5.82,
+            "pct": 0.692,
+            "amount": 23332568.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "003029",
-            "name": "吉大正元",
-            "price": 23.0,
-            "pct": -0.9475,
-            "amount": 34831200.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603039",
+            "name": "泛微网络",
+            "price": 32.88,
+            "pct": 0.3357,
+            "amount": 43284473.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
             "code": "603232",
             "name": "格尔软件",
-            "price": 20.77,
-            "pct": -4.9863,
-            "amount": 39718471.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
+            "price": 21.7,
+            "pct": -0.7319,
+            "amount": 491303233.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           }
         ],
         "visibleMemberCount": 8,
-        "tier": 2,
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "rank": 3
+        "tier": 1,
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "rank": 2
       },
       {
-        "sector": "城商行",
-        "stockCount": 15,
-        "upCount": 9,
-        "upRatio": 0.6,
-        "strongCount": 0,
-        "limitLikeCount": 0,
-        "medianPct": 0.199,
-        "averagePct": 0.1772,
-        "amount": 40257452.4,
+        "sector": "餐饮",
+        "stockCount": 3,
+        "upCount": 2,
+        "upRatio": 0.6667,
+        "strongCount": 2,
+        "limitLikeCount": 1,
+        "medianPct": 3.5088,
+        "averagePct": 4.2214,
+        "amount": 130684187.9,
         "leaders": [
           {
-            "code": "601838",
-            "name": "成都银行",
-            "price": 21.39,
-            "pct": 0.8011,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "000721",
+            "name": "西安饮食",
+            "price": 7.55,
+            "pct": 10.0583,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601229",
-            "name": "上海银行",
-            "price": 8.34,
-            "pct": 0.6031,
-            "tradeTime": "2026-12-09T09:29:00+08:00"
+            "code": "605108",
+            "name": "同庆楼",
+            "price": 11.8,
+            "pct": 3.5088,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "601169",
-            "name": "北京银行",
-            "price": 6.23,
-            "pct": 0.3221,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
+            "code": "002186",
+            "name": "全 聚 德",
+            "price": 8.78,
+            "pct": -0.9029,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "members": [
           {
-            "code": "601838",
-            "name": "成都银行",
-            "price": 21.39,
-            "pct": 0.8011,
-            "amount": 7037310.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "000721",
+            "name": "西安饮食",
+            "price": 7.55,
+            "pct": 10.0583,
+            "amount": 59191078.9,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601229",
-            "name": "上海银行",
-            "price": 8.34,
-            "pct": 0.6031,
-            "amount": 5646180.0,
-            "tradeTime": "2026-12-09T09:29:00+08:00"
+            "code": "605108",
+            "name": "同庆楼",
+            "price": 11.8,
+            "pct": 3.5088,
+            "amount": 43266096.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "601169",
-            "name": "北京银行",
-            "price": 6.23,
-            "pct": 0.3221,
-            "amount": 7289723.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
-          },
-          {
-            "code": "601187",
-            "name": "厦门银行",
-            "price": 6.24,
-            "pct": 0.3215,
-            "amount": 311376.0,
-            "tradeTime": "2026-12-09T09:28:54+08:00"
-          },
-          {
-            "code": "601009",
-            "name": "南京银行",
-            "price": 13.35,
-            "pct": 0.3005,
-            "amount": 1923735.0,
-            "tradeTime": "2026-12-09T09:29:00+08:00"
-          },
-          {
-            "code": "600919",
-            "name": "江苏银行",
-            "price": 13.67,
-            "pct": 0.2935,
-            "amount": 5189132.0,
-            "tradeTime": "2026-12-09T09:29:06+08:00"
-          },
-          {
-            "code": "600926",
-            "name": "杭州银行",
-            "price": 17.98,
-            "pct": 0.223,
-            "amount": 2659242.0,
-            "tradeTime": "2026-12-09T09:29:10+08:00"
-          },
-          {
-            "code": "601577",
-            "name": "长沙银行",
-            "price": 10.07,
-            "pct": 0.199,
-            "amount": 445094.0,
-            "tradeTime": "2026-12-09T09:29:12+08:00"
-          },
-          {
-            "code": "002142",
-            "name": "宁波银行",
-            "price": 35.42,
-            "pct": 0.0282,
-            "amount": 4529155.4,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "601665",
-            "name": "齐鲁银行",
-            "price": 6.84,
-            "pct": 0.0,
-            "amount": 1200420.0,
-            "tradeTime": "2026-12-09T09:29:17+08:00"
-          },
-          {
-            "code": "002948",
-            "name": "青岛银行",
-            "price": 6.81,
-            "pct": 0.0,
-            "amount": 1063041.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002966",
-            "name": "苏州银行",
-            "price": 9.73,
-            "pct": 0.0,
-            "amount": 903917.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600928",
-            "name": "西安银行",
-            "price": 3.67,
-            "pct": 0.0,
-            "amount": 287361.0,
-            "tradeTime": "2026-12-09T09:29:10+08:00"
-          },
-          {
-            "code": "601963",
-            "name": "重庆银行",
-            "price": 10.55,
-            "pct": -0.0947,
-            "amount": 487410.0,
-            "tradeTime": "2026-12-09T09:29:13+08:00"
-          },
-          {
-            "code": "601997",
-            "name": "贵阳银行",
-            "price": 5.87,
-            "pct": -0.3396,
-            "amount": 1284356.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
+            "code": "002186",
+            "name": "全 聚 德",
+            "price": 8.78,
+            "pct": -0.9029,
+            "amount": 28227013.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
-        "visibleMemberCount": 15,
+        "visibleMemberCount": 3,
+        "tier": 1,
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "rank": 3
+      },
+      {
+        "sector": "底盘与发动机系统",
+        "stockCount": 53,
+        "upCount": 39,
+        "upRatio": 0.7358,
+        "strongCount": 6,
+        "limitLikeCount": 0,
+        "medianPct": 0.796,
+        "averagePct": 1.0633,
+        "amount": 3685300002.41,
+        "leaders": [
+          {
+            "code": "603040",
+            "name": "新坐标",
+            "price": 47.23,
+            "pct": 7.8311,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603009",
+            "name": "北特科技",
+            "price": 71.23,
+            "pct": 5.2919,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "603305",
+            "name": "旭升集团",
+            "price": 12.28,
+            "pct": 5.137,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "603040",
+            "name": "新坐标",
+            "price": 47.23,
+            "pct": 7.8311,
+            "amount": 260772156.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603009",
+            "name": "北特科技",
+            "price": 71.23,
+            "pct": 5.2919,
+            "amount": 664590000.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "603305",
+            "name": "旭升集团",
+            "price": 12.28,
+            "pct": 5.137,
+            "amount": 134763597.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "600933",
+            "name": "爱柯迪",
+            "price": 13.94,
+            "pct": 3.8748,
+            "amount": 47137955.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "002472",
+            "name": "双环传动",
+            "price": 42.18,
+            "pct": 3.6618,
+            "amount": 282422435.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603178",
+            "name": "圣龙股份",
+            "price": 14.65,
+            "pct": 3.4605,
+            "amount": 101289081.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "605255",
+            "name": "天普股份",
+            "price": 60.98,
+            "pct": 2.8157,
+            "amount": 30944880.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002553",
+            "name": "南方精工",
+            "price": 13.9,
+            "pct": 2.6588,
+            "amount": 28614506.28,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000678",
+            "name": "襄阳轴承",
+            "price": 17.92,
+            "pct": 2.5758,
+            "amount": 515104091.12,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603166",
+            "name": "福达股份",
+            "price": 11.04,
+            "pct": 2.507,
+            "amount": 29068709.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603809",
+            "name": "豪能股份",
+            "price": 8.23,
+            "pct": 2.3632,
+            "amount": 28203368.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "000559",
+            "name": "万向钱潮",
+            "price": 10.54,
+            "pct": 1.6393,
+            "amount": 160577747.46,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002590",
+            "name": "万安科技",
+            "price": 8.76,
+            "pct": 1.6241,
+            "amount": 6176245.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603121",
+            "name": "华培动力",
+            "price": 9.57,
+            "pct": 1.5924,
+            "amount": 9507446.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "002536",
+            "name": "飞龙股份",
+            "price": 27.25,
+            "pct": 1.5276,
+            "amount": 122605303.2,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603767",
+            "name": "中马传动",
+            "price": 13.42,
+            "pct": 1.3595,
+            "amount": 14412631.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002434",
+            "name": "万里扬",
+            "price": 5.35,
+            "pct": 1.3258,
+            "amount": 13004092.64,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603949",
+            "name": "雪龙集团",
+            "price": 12.9,
+            "pct": 1.2559,
+            "amount": 6857336.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "001285",
+            "name": "瑞立科密",
+            "price": 25.99,
+            "pct": 1.0891,
+            "amount": 4509014.1,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603758",
+            "name": "秦安股份",
+            "price": 8.48,
+            "pct": 1.0727,
+            "amount": 4876804.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "visibleMemberCount": 20,
         "tier": 2,
         "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "rank": 4
       },
       {
-        "sector": "军工电子",
-        "stockCount": 20,
-        "upCount": 5,
-        "upRatio": 0.25,
-        "strongCount": 2,
-        "limitLikeCount": 0,
-        "medianPct": -0.4153,
-        "averagePct": 0.2822,
-        "amount": 123502823.82,
+        "sector": "机械基础件",
+        "stockCount": 26,
+        "upCount": 19,
+        "upRatio": 0.7308,
+        "strongCount": 6,
+        "limitLikeCount": 1,
+        "medianPct": 0.4868,
+        "averagePct": 1.2621,
+        "amount": 2325318463.58,
         "leaders": [
           {
-            "code": "002338",
-            "name": "奥普光电",
-            "price": 44.19,
-            "pct": 8.3885,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002164",
+            "name": "宁波东力",
+            "price": 27.58,
+            "pct": 9.9681,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "000547",
-            "name": "航天发展",
-            "price": 11.84,
-            "pct": 4.5013,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600592",
+            "name": "龙溪股份",
+            "price": 15.18,
+            "pct": 4.6897,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002446",
-            "name": "盛路通信",
-            "price": 6.55,
-            "pct": 2.0249,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603667",
+            "name": "五洲新春",
+            "price": 53.3,
+            "pct": 4.1219,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           }
         ],
         "members": [
           {
-            "code": "002338",
-            "name": "奥普光电",
-            "price": 44.19,
-            "pct": 8.3885,
-            "amount": 49466197.62,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002164",
+            "name": "宁波东力",
+            "price": 27.58,
+            "pct": 9.9681,
+            "amount": 1034504277.52,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "000547",
-            "name": "航天发展",
-            "price": 11.84,
-            "pct": 4.5013,
-            "amount": 49522552.32,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600592",
+            "name": "龙溪股份",
+            "price": 15.18,
+            "pct": 4.6897,
+            "amount": 160097087.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002446",
-            "name": "盛路通信",
-            "price": 6.55,
-            "pct": 2.0249,
-            "amount": 1510430.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603667",
+            "name": "五洲新春",
+            "price": 53.3,
+            "pct": 4.1219,
+            "amount": 280664769.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "001270",
-            "name": "铖昌科技",
-            "price": 80.8,
-            "pct": 0.4975,
-            "amount": 4242000.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603699",
+            "name": "纽威股份",
+            "price": 41.99,
+            "pct": 3.4746,
+            "amount": 67221605.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "600990",
-            "name": "四创电子",
-            "price": 15.99,
-            "pct": 0.3137,
-            "amount": 2518425.0,
-            "tradeTime": "2026-12-09T09:28:54+08:00"
+            "code": "601177",
+            "name": "杭齿前进",
+            "price": 13.07,
+            "pct": 3.3202,
+            "amount": 29507898.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002465",
-            "name": "海格通信",
-            "price": 9.3,
-            "pct": 0.0,
-            "amount": 3177810.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002896",
+            "name": "中大力德",
+            "price": 55.58,
+            "pct": 3.1169,
+            "amount": 81830447.74,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002413",
-            "name": "雷科防务",
-            "price": 6.78,
-            "pct": -0.1473,
-            "amount": 1068528.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "001306",
+            "name": "夏厦精密",
+            "price": 64.43,
+            "pct": 2.1563,
+            "amount": 82443212.31,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002151",
-            "name": "北斗星通",
-            "price": 24.18,
-            "pct": -0.2887,
-            "amount": 461838.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603915",
+            "name": "国茂股份",
+            "price": 14.2,
+            "pct": 1.2839,
+            "amount": 19795664.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "600855",
-            "name": "航天长峰",
-            "price": 11.04,
-            "pct": -0.361,
-            "amount": 196512.0,
-            "tradeTime": "2026-12-09T09:28:52+08:00"
+            "code": "001268",
+            "name": "联合精密",
+            "price": 18.65,
+            "pct": 1.084,
+            "amount": 9215309.6,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "600562",
-            "name": "国睿科技",
-            "price": 22.0,
-            "pct": -0.4074,
-            "amount": 682000.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
+            "code": "002438",
+            "name": "江苏神通",
+            "price": 11.54,
+            "pct": 1.0508,
+            "amount": 9079299.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "000733",
-            "name": "振华科技",
-            "price": 35.3,
-            "pct": -0.4231,
-            "amount": 946040.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002347",
+            "name": "泰尔股份",
+            "price": 5.57,
+            "pct": 0.7233,
+            "amount": 16804864.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "600590",
-            "name": "泰豪科技",
-            "price": 6.57,
-            "pct": -0.4545,
-            "amount": 448731.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
+            "code": "002871",
+            "name": "伟隆股份",
+            "price": 12.73,
+            "pct": 0.5529,
+            "amount": 3226576.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "603712",
-            "name": "七一二",
-            "price": 11.1,
-            "pct": -0.5376,
-            "amount": 751470.0,
-            "tradeTime": "2026-12-09T09:29:16+08:00"
+            "code": "605060",
+            "name": "联德股份",
+            "price": 28.89,
+            "pct": 0.487,
+            "amount": 8252009.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "002214",
-            "name": "大立科技",
-            "price": 16.11,
-            "pct": -0.5556,
-            "amount": 314145.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002633",
+            "name": "申科股份",
+            "price": 12.39,
+            "pct": 0.4866,
+            "amount": 3703790.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603267",
-            "name": "鸿远电子",
-            "price": 37.14,
-            "pct": -0.5622,
-            "amount": 252552.0,
-            "tradeTime": "2026-12-09T09:29:14+08:00"
+            "code": "603617",
+            "name": "君禾股份",
+            "price": 5.64,
+            "pct": 0.3559,
+            "amount": 3113722.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "603678",
-            "name": "火炬电子",
-            "price": 29.41,
-            "pct": -0.8429,
-            "amount": 1317568.0,
-            "tradeTime": "2026-12-09T09:29:06+08:00"
+            "code": "000777",
+            "name": "中核科技",
+            "price": 14.37,
+            "pct": 0.3492,
+            "amount": 18455834.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002935",
-            "name": "天奥电子",
-            "price": 13.6,
-            "pct": -0.9468,
-            "amount": 359040.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "601002",
+            "name": "晋亿实业",
+            "price": 4.31,
+            "pct": 0.2326,
+            "amount": 3273394.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002179",
-            "name": "中航光电",
-            "price": 35.61,
-            "pct": -0.9733,
-            "amount": 1940745.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603308",
+            "name": "应流股份",
+            "price": 28.18,
+            "pct": 0.1777,
+            "amount": 32258058.0,
+            "tradeTime": "2026-12-09T09:42:32+08:00"
           },
           {
-            "code": "002414",
-            "name": "高德红外",
-            "price": 10.62,
-            "pct": -1.2093,
-            "amount": 1526879.88,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002931",
+            "name": "锋龙股份",
+            "price": 47.29,
+            "pct": 0.1482,
+            "amount": 197314695.81,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002025",
-            "name": "航天电器",
-            "price": 57.6,
-            "pct": -2.3729,
-            "amount": 2799360.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603757",
+            "name": "大元泵业",
+            "price": 34.87,
+            "pct": -0.0573,
+            "amount": 23190445.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           }
         ],
         "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "rank": 5
+      },
+      {
+        "sector": "行业应用软件",
+        "stockCount": 49,
+        "upCount": 34,
+        "upRatio": 0.6939,
+        "strongCount": 6,
+        "limitLikeCount": 3,
+        "medianPct": 0.5519,
+        "averagePct": 1.2346,
+        "amount": 7128063069.32,
+        "leaders": [
+          {
+            "code": "002657",
+            "name": "中科金财",
+            "price": 15.4,
+            "pct": 10.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "003005",
+            "name": "竞业达",
+            "price": 13.98,
+            "pct": 9.9921,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002331",
+            "name": "皖通科技",
+            "price": 8.5,
+            "pct": 9.9612,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "002657",
+            "name": "中科金财",
+            "price": 15.4,
+            "pct": 10.0,
+            "amount": 159917313.7,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "003005",
+            "name": "竞业达",
+            "price": 13.98,
+            "pct": 9.9921,
+            "amount": 201254521.28,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002331",
+            "name": "皖通科技",
+            "price": 8.5,
+            "pct": 9.9612,
+            "amount": 97346250.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000555",
+            "name": "神州信息",
+            "price": 14.15,
+            "pct": 5.4396,
+            "amount": 1148704177.16,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000409",
+            "name": "云鼎科技",
+            "price": 10.19,
+            "pct": 5.0515,
+            "amount": 204795009.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002990",
+            "name": "盛视科技",
+            "price": 37.21,
+            "pct": 3.7936,
+            "amount": 324712534.27,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002253",
+            "name": "川大智胜",
+            "price": 7.62,
+            "pct": 2.5572,
+            "amount": 14102310.76,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603528",
+            "name": "多伦科技",
+            "price": 6.67,
+            "pct": 1.8321,
+            "amount": 24534862.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "600756",
+            "name": "浪潮软件",
+            "price": 12.74,
+            "pct": 1.7572,
+            "amount": 26895177.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603990",
+            "name": "麦迪科技",
+            "price": 20.18,
+            "pct": 1.7137,
+            "amount": 100326890.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "002642",
+            "name": "荣联科技",
+            "price": 12.51,
+            "pct": 1.7073,
+            "amount": 1551887937.5,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600571",
+            "name": "信雅达",
+            "price": 10.06,
+            "pct": 1.6162,
+            "amount": 87954275.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000948",
+            "name": "南天信息",
+            "price": 13.78,
+            "pct": 1.4728,
+            "amount": 31675036.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002063",
+            "name": "远光软件",
+            "price": 5.23,
+            "pct": 1.3566,
+            "amount": 68355712.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002777",
+            "name": "久远银海",
+            "price": 11.75,
+            "pct": 1.2931,
+            "amount": 16176005.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002380",
+            "name": "科远智慧",
+            "price": 24.4,
+            "pct": 1.2448,
+            "amount": 14075430.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002368",
+            "name": "太极股份",
+            "price": 12.52,
+            "pct": 1.2126,
+            "amount": 36538441.21,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600271",
+            "name": "航天信息",
+            "price": 6.7,
+            "pct": 1.0558,
+            "amount": 21171083.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "600536",
+            "name": "中国软件",
+            "price": 30.99,
+            "pct": 0.9775,
+            "amount": 189705819.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "002401",
+            "name": "中远海科",
+            "price": 11.18,
+            "pct": 0.9025,
+            "amount": 6069310.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "visibleMemberCount": 20,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 6
+      },
+      {
+        "sector": "车身附件及饰件",
+        "stockCount": 33,
+        "upCount": 23,
+        "upRatio": 0.697,
+        "strongCount": 5,
+        "limitLikeCount": 0,
+        "medianPct": 0.5348,
+        "averagePct": 0.9256,
+        "amount": 1657567351.12,
+        "leaders": [
+          {
+            "code": "603418",
+            "name": "友升股份",
+            "price": 40.28,
+            "pct": 6.0838,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "002870",
+            "name": "香山股份",
+            "price": 35.54,
+            "pct": 4.8996,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002048",
+            "name": "宁波华翔",
+            "price": 18.8,
+            "pct": 4.1551,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "603418",
+            "name": "友升股份",
+            "price": 40.28,
+            "pct": 6.0838,
+            "amount": 40037826.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "002870",
+            "name": "香山股份",
+            "price": 35.54,
+            "pct": 4.8996,
+            "amount": 44896698.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002048",
+            "name": "宁波华翔",
+            "price": 18.8,
+            "pct": 4.1551,
+            "amount": 166413877.1,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "601689",
+            "name": "拓普集团",
+            "price": 47.77,
+            "pct": 3.5776,
+            "amount": 309364451.0,
+            "tradeTime": "2026-12-09T09:42:32+08:00"
+          },
+          {
+            "code": "603730",
+            "name": "岱美股份",
+            "price": 8.91,
+            "pct": 3.125,
+            "amount": 35029213.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000700",
+            "name": "模塑科技",
+            "price": 17.39,
+            "pct": 2.054,
+            "amount": 345554524.95,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603006",
+            "name": "联明股份",
+            "price": 10.53,
+            "pct": 1.4451,
+            "amount": 4730102.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603286",
+            "name": "日盈电子",
+            "price": 54.11,
+            "pct": 1.3296,
+            "amount": 45403139.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "001319",
+            "name": "铭科精技",
+            "price": 17.8,
+            "pct": 1.309,
+            "amount": 3130268.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002101",
+            "name": "广东鸿图",
+            "price": 7.18,
+            "pct": 1.2694,
+            "amount": 7830016.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603997",
+            "name": "继峰股份",
+            "price": 9.65,
+            "pct": 1.2592,
+            "amount": 73993931.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "600660",
+            "name": "福耀玻璃",
+            "price": 54.7,
+            "pct": 0.9598,
+            "amount": 183643118.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603239",
+            "name": "浙江仙通",
+            "price": 11.94,
+            "pct": 0.7595,
+            "amount": 2495702.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "601799",
+            "name": "星宇股份",
+            "price": 60.31,
+            "pct": 0.7349,
+            "amount": 18971431.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "605228",
+            "name": "神通科技",
+            "price": 9.22,
+            "pct": 0.655,
+            "amount": 3213323.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "605068",
+            "name": "明新旭腾",
+            "price": 17.05,
+            "pct": 0.59,
+            "amount": 4228280.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "600626",
+            "name": "申达股份",
+            "price": 3.76,
+            "pct": 0.5348,
+            "amount": 11249912.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "605128",
+            "name": "上海沿浦",
+            "price": 19.12,
+            "pct": 0.4729,
+            "amount": 7071360.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603306",
+            "name": "华懋科技",
+            "price": 44.51,
+            "pct": 0.3381,
+            "amount": 144659604.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "600741",
+            "name": "华域汽车",
+            "price": 15.39,
+            "pct": 0.3259,
+            "amount": 32915428.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          }
+        ],
+        "visibleMemberCount": 20,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 7
       },
       {
         "sector": "其他专用设备",
         "stockCount": 39,
-        "upCount": 7,
-        "upRatio": 0.1795,
-        "strongCount": 2,
-        "limitLikeCount": 1,
-        "medianPct": -0.4267,
-        "averagePct": -0.0023,
-        "amount": 60341911.0,
+        "upCount": 22,
+        "upRatio": 0.5641,
+        "strongCount": 4,
+        "limitLikeCount": 2,
+        "medianPct": 0.1603,
+        "averagePct": 0.8507,
+        "amount": 1563896140.92,
         "leaders": [
+          {
+            "code": "603203",
+            "name": "快克智能",
+            "price": 37.6,
+            "pct": 10.0059,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
           {
             "code": "002786",
             "name": "银宝山新",
             "price": 7.04,
             "pct": 10.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "603273",
             "name": "天元智能",
-            "price": 15.0,
-            "pct": 3.2347,
-            "tradeTime": "2026-12-09T09:29:12+08:00"
-          },
-          {
-            "code": "001223",
-            "name": "欧克科技",
-            "price": 36.03,
-            "pct": 1.3502,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 15.45,
+            "pct": 6.3317,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "members": [
           {
+            "code": "603203",
+            "name": "快克智能",
+            "price": 37.6,
+            "pct": 10.0059,
+            "amount": 265638539.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
             "code": "002786",
             "name": "银宝山新",
             "price": 7.04,
             "pct": 10.0,
-            "amount": 6345152.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "amount": 25275008.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "603273",
             "name": "天元智能",
-            "price": 15.0,
-            "pct": 3.2347,
-            "amount": 9763500.0,
-            "tradeTime": "2026-12-09T09:29:12+08:00"
+            "price": 15.45,
+            "pct": 6.3317,
+            "amount": 172557781.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "001223",
             "name": "欧克科技",
-            "price": 36.03,
-            "pct": 1.3502,
-            "amount": 1005237.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 36.69,
+            "pct": 3.2068,
+            "amount": 33649975.6,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002690",
-            "name": "美亚光电",
-            "price": 18.74,
-            "pct": 1.0787,
-            "amount": 384170.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002031",
+            "name": "巨轮智能",
+            "price": 4.69,
+            "pct": 2.4017,
+            "amount": 47333665.9,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603011",
+            "name": "合锻智能",
+            "price": 18.76,
+            "pct": 2.2901,
+            "amount": 471535552.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "002009",
+            "name": "天奇股份",
+            "price": 15.53,
+            "pct": 1.7027,
+            "amount": 46455067.55,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002595",
+            "name": "豪迈科技",
+            "price": 44.65,
+            "pct": 1.2701,
+            "amount": 14827172.88,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002564",
+            "name": "天沃科技",
+            "price": 3.79,
+            "pct": 1.0667,
+            "amount": 10085226.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
             "code": "603956",
             "name": "威派格",
             "price": 7.6,
             "pct": 0.9296,
-            "amount": 7169840.0,
-            "tradeTime": "2026-12-09T09:29:04+08:00"
+            "amount": 88416183.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "603032",
-            "name": "德新科技",
-            "price": 14.18,
-            "pct": 0.9253,
-            "amount": 606904.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "002698",
+            "name": "博实股份",
+            "price": 10.0,
+            "pct": 0.9082,
+            "amount": 8365575.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603282",
-            "name": "亚光股份",
-            "price": 12.2,
-            "pct": 0.4115,
-            "amount": 108580.0,
-            "tradeTime": "2026-12-09T09:29:15+08:00"
-          },
-          {
-            "code": "000856",
-            "name": "冀东装备",
-            "price": 8.17,
-            "pct": 0.0,
-            "amount": 94772.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600444",
-            "name": "国机通用",
-            "price": 11.64,
-            "pct": -0.0858,
-            "amount": 261900.0,
-            "tradeTime": "2026-12-09T09:29:17+08:00"
-          },
-          {
-            "code": "603173",
-            "name": "福斯达",
-            "price": 33.28,
-            "pct": -0.0901,
-            "amount": 189696.0,
-            "tradeTime": "2026-12-09T09:29:17+08:00"
-          },
-          {
-            "code": "603159",
-            "name": "上海亚虹",
-            "price": 20.6,
-            "pct": -0.097,
-            "amount": 30900.0,
-            "tradeTime": "2026-12-09T09:29:09+08:00"
+            "code": "600499",
+            "name": "科达制造",
+            "price": 13.04,
+            "pct": 0.8507,
+            "amount": 66557591.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
             "code": "603135",
             "name": "中重科技",
-            "price": 7.55,
-            "pct": -0.1323,
-            "amount": 306530.0,
-            "tradeTime": "2026-12-09T09:29:08+08:00"
+            "price": 7.62,
+            "pct": 0.7937,
+            "amount": 9621369.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "603912",
-            "name": "佳力图",
-            "price": 6.66,
-            "pct": -0.1499,
-            "amount": 2199132.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
-          },
-          {
-            "code": "002595",
-            "name": "豪迈科技",
-            "price": 44.0,
-            "pct": -0.2041,
-            "amount": 35200.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603011",
-            "name": "合锻智能",
-            "price": 18.3,
-            "pct": -0.2181,
-            "amount": 17888250.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          },
-          {
-            "code": "002337",
-            "name": "赛象科技",
-            "price": 3.97,
-            "pct": -0.2513,
-            "amount": 16674.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002613",
-            "name": "北玻股份",
-            "price": 3.04,
-            "pct": -0.3279,
-            "amount": 114000.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002009",
-            "name": "天奇股份",
-            "price": 15.21,
-            "pct": -0.3929,
-            "amount": 1312623.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "001225",
-            "name": "和泰机电",
-            "price": 28.1,
-            "pct": -0.4252,
-            "amount": 61820.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002430",
+            "name": "杭氧股份",
+            "price": 25.2,
+            "pct": 0.5988,
+            "amount": 32003131.35,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
             "code": "603855",
             "name": "华荣股份",
-            "price": 18.67,
-            "pct": -0.4267,
-            "amount": 5601.0,
-            "tradeTime": "2026-12-09T09:29:10+08:00"
+            "price": 18.85,
+            "pct": 0.5333,
+            "amount": 5796077.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "002337",
+            "name": "赛象科技",
+            "price": 4.0,
+            "pct": 0.5025,
+            "amount": 4077575.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000856",
+            "name": "冀东装备",
+            "price": 8.2,
+            "pct": 0.3672,
+            "amount": 3769569.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603895",
+            "name": "天永智能",
+            "price": 25.0,
+            "pct": 0.2808,
+            "amount": 1649722.0,
+            "tradeTime": "2026-12-09T09:42:32+08:00"
+          },
+          {
+            "code": "002757",
+            "name": "南兴股份",
+            "price": 15.64,
+            "pct": 0.2564,
+            "amount": 16398537.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "600579",
+            "name": "中化装备",
+            "price": 6.25,
+            "pct": 0.1603,
+            "amount": 5451819.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           }
         ],
         "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 6
-      },
-      {
-        "sector": "金属制品",
-        "stockCount": 16,
-        "upCount": 2,
-        "upRatio": 0.125,
-        "strongCount": 2,
-        "limitLikeCount": 1,
-        "medianPct": -0.8244,
-        "averagePct": 0.2019,
-        "amount": 158692068.0,
-        "leaders": [
-          {
-            "code": "002843",
-            "name": "泰嘉股份",
-            "price": 18.63,
-            "pct": 9.9764,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603112",
-            "name": "华翔股份",
-            "price": 20.0,
-            "pct": 4.2753,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
-          },
-          {
-            "code": "002722",
-            "name": "物产金轮",
-            "price": 11.66,
-            "pct": -0.0857,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "002843",
-            "name": "泰嘉股份",
-            "price": 18.63,
-            "pct": 9.9764,
-            "amount": 103471020.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603112",
-            "name": "华翔股份",
-            "price": 20.0,
-            "pct": 4.2753,
-            "amount": 45636000.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
-          },
-          {
-            "code": "002722",
-            "name": "物产金轮",
-            "price": 11.66,
-            "pct": -0.0857,
-            "amount": 33814.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600558",
-            "name": "大西洋",
-            "price": 4.52,
-            "pct": -0.2208,
-            "amount": 2501820.0,
-            "tradeTime": "2026-12-09T09:29:16+08:00"
-          },
-          {
-            "code": "600860",
-            "name": "京城股份",
-            "price": 6.99,
-            "pct": -0.569,
-            "amount": 25863.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          },
-          {
-            "code": "002132",
-            "name": "恒星科技",
-            "price": 2.91,
-            "pct": -0.6826,
-            "amount": 185949.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600114",
-            "name": "东睦股份",
-            "price": 18.51,
-            "pct": -0.7507,
-            "amount": 268395.0,
-            "tradeTime": "2026-12-09T09:28:48+08:00"
-          },
-          {
-            "code": "002342",
-            "name": "巨力索具",
-            "price": 6.03,
-            "pct": -0.8224,
-            "amount": 938268.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603028",
-            "name": "赛福天",
-            "price": 6.0,
-            "pct": -0.8264,
-            "amount": 286200.0,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
-          },
-          {
-            "code": "000039",
-            "name": "中集集团",
-            "price": 9.5,
-            "pct": -0.8351,
-            "amount": 180500.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "001379",
-            "name": "腾达科技",
-            "price": 13.62,
-            "pct": -0.8734,
-            "amount": 81720.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600992",
-            "name": "贵绳股份",
-            "price": 7.92,
-            "pct": -0.8761,
-            "amount": 118008.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          },
-          {
-            "code": "603969",
-            "name": "银龙股份",
-            "price": 5.06,
-            "pct": -0.9785,
-            "amount": 131054.0,
-            "tradeTime": "2026-12-09T09:29:02+08:00"
-          },
-          {
-            "code": "002150",
-            "name": "正泰电源",
-            "price": 16.12,
-            "pct": -1.0436,
-            "amount": 138632.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603270",
-            "name": "金帝股份",
-            "price": 29.0,
-            "pct": -1.0914,
-            "amount": 2621600.0,
-            "tradeTime": "2026-12-09T09:29:12+08:00"
-          },
-          {
-            "code": "603278",
-            "name": "大业股份",
-            "price": 11.55,
-            "pct": -1.3664,
-            "amount": 2073225.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
-          }
-        ],
-        "visibleMemberCount": 16,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 7
-      },
-      {
-        "sector": "行业应用软件",
-        "stockCount": 49,
-        "upCount": 6,
-        "upRatio": 0.1224,
-        "strongCount": 2,
-        "limitLikeCount": 1,
-        "medianPct": -0.5519,
-        "averagePct": -0.3774,
-        "amount": 427670901.99,
-        "leaders": [
-          {
-            "code": "002331",
-            "name": "皖通科技",
-            "price": 8.5,
-            "pct": 9.9612,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002642",
-            "name": "荣联科技",
-            "price": 12.72,
-            "pct": 3.4146,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603990",
-            "name": "麦迪科技",
-            "price": 20.21,
-            "pct": 1.8649,
-            "tradeTime": "2026-12-09T09:29:08+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "002331",
-            "name": "皖通科技",
-            "price": 8.5,
-            "pct": 9.9612,
-            "amount": 21590850.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002642",
-            "name": "荣联科技",
-            "price": 12.72,
-            "pct": 3.4146,
-            "amount": 106807296.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603990",
-            "name": "麦迪科技",
-            "price": 20.21,
-            "pct": 1.8649,
-            "amount": 4048063.0,
-            "tradeTime": "2026-12-09T09:29:08+08:00"
-          },
-          {
-            "code": "002063",
-            "name": "远光软件",
-            "price": 5.2,
-            "pct": 0.7752,
-            "amount": 2772120.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002771",
-            "name": "真视通",
-            "price": 15.65,
-            "pct": 0.3205,
-            "amount": 7648155.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002322",
-            "name": "理工能科",
-            "price": 13.3,
-            "pct": 0.1506,
-            "amount": 635740.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002908",
-            "name": "德生科技",
-            "price": 6.31,
-            "pct": 0.0,
-            "amount": 1320683.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002253",
-            "name": "川大智胜",
-            "price": 7.43,
-            "pct": 0.0,
-            "amount": 198381.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000948",
-            "name": "南天信息",
-            "price": 13.57,
-            "pct": -0.0736,
-            "amount": 1328503.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "003005",
-            "name": "竞业达",
-            "price": 12.7,
-            "pct": -0.0787,
-            "amount": 8319770.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600571",
-            "name": "信雅达",
-            "price": 9.89,
-            "pct": -0.101,
-            "amount": 1858331.0,
-            "tradeTime": "2026-12-09T09:28:54+08:00"
-          },
-          {
-            "code": "002609",
-            "name": "捷顺科技",
-            "price": 7.22,
-            "pct": -0.1383,
-            "amount": 5054.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002401",
-            "name": "中远海科",
-            "price": 11.06,
-            "pct": -0.1805,
-            "amount": 53088.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603927",
-            "name": "中科软",
-            "price": 13.76,
-            "pct": -0.2175,
-            "amount": 583424.0,
-            "tradeTime": "2026-12-09T09:28:58+08:00"
-          },
-          {
-            "code": "600718",
-            "name": "东软集团",
-            "price": 8.37,
-            "pct": -0.2384,
-            "amount": 470394.0,
-            "tradeTime": "2026-12-09T09:29:10+08:00"
-          },
-          {
-            "code": "002649",
-            "name": "博彦科技",
-            "price": 9.19,
-            "pct": -0.3254,
-            "amount": 304189.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002474",
-            "name": "榕基软件",
-            "price": 5.75,
-            "pct": -0.3466,
-            "amount": 1368500.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002987",
-            "name": "京北方",
-            "price": 10.46,
-            "pct": -0.381,
-            "amount": 390367.2,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603636",
-            "name": "南威软件",
-            "price": 7.43,
-            "pct": -0.4021,
-            "amount": 979274.0,
-            "tradeTime": "2026-12-09T09:28:55+08:00"
-          },
-          {
-            "code": "600271",
-            "name": "航天信息",
-            "price": 6.6,
-            "pct": -0.4525,
-            "amount": 298320.0,
-            "tradeTime": "2026-12-09T09:29:05+08:00"
-          }
-        ],
-        "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "rank": 8
       },
       {
-        "sector": "冰洗",
-        "stockCount": 6,
-        "upCount": 3,
-        "upRatio": 0.5,
-        "strongCount": 1,
-        "limitLikeCount": 1,
-        "medianPct": 0.1457,
-        "averagePct": 1.8178,
-        "amount": 129863336.52,
+        "sector": "工业控制设备",
+        "stockCount": 15,
+        "upCount": 10,
+        "upRatio": 0.6667,
+        "strongCount": 3,
+        "limitLikeCount": 0,
+        "medianPct": 0.8929,
+        "averagePct": 1.1305,
+        "amount": 649018868.39,
         "leaders": [
           {
-            "code": "000521",
-            "name": "长虹美菱",
-            "price": 6.68,
-            "pct": 10.0494,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002979",
+            "name": "雷赛智能",
+            "price": 51.84,
+            "pct": 4.7273,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600983",
-            "name": "惠而浦",
-            "price": 9.51,
-            "pct": 0.9554,
-            "tradeTime": "2026-12-09T09:29:20+08:00"
+            "code": "603275",
+            "name": "众辰科技",
+            "price": 33.32,
+            "pct": 3.3178,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "600690",
-            "name": "海尔智家",
-            "price": 22.9,
-            "pct": 0.3946,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
+            "code": "603015",
+            "name": "弘讯科技",
+            "price": 9.29,
+            "pct": 3.2222,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "members": [
           {
-            "code": "000521",
-            "name": "长虹美菱",
-            "price": 6.68,
-            "pct": 10.0494,
-            "amount": 118446847.52,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002979",
+            "name": "雷赛智能",
+            "price": 51.84,
+            "pct": 4.7273,
+            "amount": 205777157.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600983",
-            "name": "惠而浦",
-            "price": 9.51,
-            "pct": 0.9554,
-            "amount": 5319894.0,
-            "tradeTime": "2026-12-09T09:29:20+08:00"
+            "code": "603275",
+            "name": "众辰科技",
+            "price": 33.32,
+            "pct": 3.3178,
+            "amount": 10359007.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
-            "code": "600690",
-            "name": "海尔智家",
-            "price": 22.9,
-            "pct": 0.3946,
-            "amount": 4183830.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
+            "code": "603015",
+            "name": "弘讯科技",
+            "price": 9.29,
+            "pct": 3.2222,
+            "amount": 11704464.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "001387",
-            "name": "雪祺电气",
-            "price": 9.69,
-            "pct": -0.1031,
-            "amount": 57171.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603025",
+            "name": "大豪科技",
+            "price": 12.51,
+            "pct": 2.6251,
+            "amount": 49272426.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "600336",
-            "name": "澳柯玛",
-            "price": 5.33,
-            "pct": -0.1873,
-            "amount": 1689610.0,
-            "tradeTime": "2026-12-09T09:29:20+08:00"
+            "code": "002527",
+            "name": "新时达",
+            "price": 10.64,
+            "pct": 1.8182,
+            "amount": 24983472.5,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002668",
-            "name": "TCL智家",
-            "price": 9.88,
-            "pct": -0.202,
-            "amount": 165984.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603416",
+            "name": "信捷电气",
+            "price": 40.27,
+            "pct": 1.5637,
+            "amount": 16365771.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002184",
+            "name": "海得控制",
+            "price": 9.15,
+            "pct": 1.4412,
+            "amount": 4592297.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "605288",
+            "name": "凯迪股份",
+            "price": 56.5,
+            "pct": 0.8929,
+            "amount": 23138328.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002334",
+            "name": "英威腾",
+            "price": 5.76,
+            "pct": 0.8757,
+            "amount": 4980450.25,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002957",
+            "name": "科瑞技术",
+            "price": 25.44,
+            "pct": 0.6329,
+            "amount": 32732336.76,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "001266",
+            "name": "宏英智能",
+            "price": 29.93,
+            "pct": -0.2998,
+            "amount": 12429681.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603283",
+            "name": "赛腾股份",
+            "price": 41.43,
+            "pct": -0.6475,
+            "amount": 99955973.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "600560",
+            "name": "金自天正",
+            "price": 10.64,
+            "pct": -0.7463,
+            "amount": 12377701.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "603583",
+            "name": "捷昌驱动",
+            "price": 27.31,
+            "pct": -1.0507,
+            "amount": 78688930.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002975",
+            "name": "博杰股份",
+            "price": 73.17,
+            "pct": -1.4147,
+            "amount": 61660873.88,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           }
         ],
-        "visibleMemberCount": 6,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
+        "visibleMemberCount": 15,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "rank": 9
-      },
-      {
-        "sector": "大气治理",
-        "stockCount": 5,
-        "upCount": 2,
-        "upRatio": 0.4,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": 0.0,
-        "averagePct": 1.2479,
-        "amount": 6492113.0,
-        "leaders": [
-          {
-            "code": "603315",
-            "name": "福鞍股份",
-            "price": 8.71,
-            "pct": 5.8323,
-            "tradeTime": "2026-12-09T09:28:57+08:00"
-          },
-          {
-            "code": "603177",
-            "name": "德创环保",
-            "price": 7.94,
-            "pct": 1.0178,
-            "tradeTime": "2026-12-09T09:29:15+08:00"
-          },
-          {
-            "code": "003027",
-            "name": "同兴科技",
-            "price": 12.84,
-            "pct": 0.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "603315",
-            "name": "福鞍股份",
-            "price": 8.71,
-            "pct": 5.8323,
-            "amount": 2048592.0,
-            "tradeTime": "2026-12-09T09:28:57+08:00"
-          },
-          {
-            "code": "603177",
-            "name": "德创环保",
-            "price": 7.94,
-            "pct": 1.0178,
-            "amount": 308866.0,
-            "tradeTime": "2026-12-09T09:29:15+08:00"
-          },
-          {
-            "code": "003027",
-            "name": "同兴科技",
-            "price": 12.84,
-            "pct": 0.0,
-            "amount": 142524.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600133",
-            "name": "东湖高新",
-            "price": 6.37,
-            "pct": -0.1567,
-            "amount": 187915.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          },
-          {
-            "code": "002549",
-            "name": "凯美特气",
-            "price": 10.96,
-            "pct": -0.4541,
-            "amount": 3804216.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "visibleMemberCount": 5,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 10
-      },
-      {
-        "sector": "网络接配及塔设",
-        "stockCount": 5,
-        "upCount": 2,
-        "upRatio": 0.4,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.3613,
-        "averagePct": 1.192,
-        "amount": 56586503.0,
-        "leaders": [
-          {
-            "code": "002194",
-            "name": "武汉凡谷",
-            "price": 9.5,
-            "pct": 6.383,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002792",
-            "name": "通宇通讯",
-            "price": 24.12,
-            "pct": 1.6435,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002897",
-            "name": "意华股份",
-            "price": 52.4,
-            "pct": -0.3613,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "002194",
-            "name": "武汉凡谷",
-            "price": 9.5,
-            "pct": 6.383,
-            "amount": 17347000.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002792",
-            "name": "通宇通讯",
-            "price": 24.12,
-            "pct": 1.6435,
-            "amount": 8065728.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002897",
-            "name": "意华股份",
-            "price": 52.4,
-            "pct": -0.3613,
-            "amount": 29904680.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002902",
-            "name": "铭普光磁",
-            "price": 19.1,
-            "pct": -0.8307,
-            "amount": 739170.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "001267",
-            "name": "汇绿生态",
-            "price": 19.27,
-            "pct": -0.8745,
-            "amount": 529925.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "visibleMemberCount": 5,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 11
       },
       {
         "sector": "旅游景区",
         "stockCount": 15,
-        "upCount": 5,
-        "upRatio": 0.3333,
-        "strongCount": 1,
+        "upCount": 11,
+        "upRatio": 0.7333,
+        "strongCount": 2,
         "limitLikeCount": 0,
-        "medianPct": 0.0,
-        "averagePct": 0.3107,
-        "amount": 41066290.0,
+        "medianPct": 0.6711,
+        "averagePct": 1.0392,
+        "amount": 959552565.09,
         "leaders": [
           {
             "code": "000888",
             "name": "峨眉山Ａ",
-            "price": 11.4,
-            "pct": 5.1661,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 11.49,
+            "pct": 5.9963,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603099",
-            "name": "长白山",
-            "price": 32.8,
-            "pct": 0.7371,
-            "tradeTime": "2026-12-09T09:28:56+08:00"
+            "code": "600749",
+            "name": "西藏旅游",
+            "price": 11.04,
+            "pct": 3.4677,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
             "code": "000978",
             "name": "桂林旅游",
-            "price": 5.98,
-            "pct": 0.6734,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 6.08,
+            "pct": 2.3569,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "members": [
           {
             "code": "000888",
             "name": "峨眉山Ａ",
-            "price": 11.4,
-            "pct": 5.1661,
-            "amount": 29402880.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 11.49,
+            "pct": 5.9963,
+            "amount": 394612535.09,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603099",
-            "name": "长白山",
-            "price": 32.8,
-            "pct": 0.7371,
-            "amount": 3191440.0,
-            "tradeTime": "2026-12-09T09:28:56+08:00"
+            "code": "600749",
+            "name": "西藏旅游",
+            "price": 11.04,
+            "pct": 3.4677,
+            "amount": 65921424.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
           },
           {
             "code": "000978",
             "name": "桂林旅游",
-            "price": 5.98,
-            "pct": 0.6734,
-            "amount": 1591876.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 6.08,
+            "pct": 2.3569,
+            "amount": 101629360.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603402",
+            "name": "陕西旅游",
+            "price": 49.51,
+            "pct": 1.0408,
+            "amount": 31463449.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "000430",
+            "name": "张家界",
+            "price": 5.61,
+            "pct": 0.7181,
+            "amount": 14993893.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "603199",
             "name": "九华旅游",
-            "price": 35.61,
-            "pct": 0.4513,
-            "amount": 1036251.0,
-            "tradeTime": "2026-12-09T09:28:56+08:00"
+            "price": 35.69,
+            "pct": 0.677,
+            "amount": 16128238.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603099",
+            "name": "长白山",
+            "price": 32.78,
+            "pct": 0.6757,
+            "amount": 127736979.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "000558",
+            "name": "天府文旅",
+            "price": 3.0,
+            "pct": 0.6711,
+            "amount": 25400670.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "600706",
             "name": "曲江文旅",
-            "price": 6.29,
-            "pct": 0.1592,
-            "amount": 351611.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
-          },
-          {
-            "code": "002627",
-            "name": "三峡旅游",
-            "price": 6.58,
-            "pct": 0.0,
-            "amount": 434280.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600576",
-            "name": "祥源文旅",
-            "price": 4.89,
-            "pct": 0.0,
-            "amount": 250857.0,
-            "tradeTime": "2026-12-09T09:28:55+08:00"
-          },
-          {
-            "code": "603136",
-            "name": "天目湖",
-            "price": 7.64,
-            "pct": 0.0,
-            "amount": 106196.0,
-            "tradeTime": "2026-12-09T09:29:05+08:00"
+            "price": 6.32,
+            "pct": 0.6369,
+            "amount": 25578674.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "600054",
             "name": "黄山旅游",
-            "price": 9.96,
-            "pct": 0.0,
-            "amount": 97608.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
+            "price": 10.02,
+            "pct": 0.6024,
+            "amount": 11554776.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "603136",
+            "name": "天目湖",
+            "price": 7.66,
+            "pct": 0.2618,
+            "amount": 7771793.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
             "code": "002033",
             "name": "丽江股份",
             "price": 8.42,
             "pct": -0.1186,
-            "amount": 445418.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "amount": 23623498.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600576",
+            "name": "祥源文旅",
+            "price": 4.88,
+            "pct": -0.2045,
+            "amount": 10195635.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "002627",
+            "name": "三峡旅游",
+            "price": 6.55,
+            "pct": -0.4559,
+            "amount": 11758249.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "600593",
             "name": "大连圣亚",
-            "price": 33.85,
-            "pct": -0.1475,
-            "amount": 1854980.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
-          },
-          {
-            "code": "000558",
-            "name": "天府文旅",
-            "price": 2.97,
-            "pct": -0.3356,
-            "amount": 494208.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000430",
-            "name": "张家界",
-            "price": 5.55,
-            "pct": -0.3591,
-            "amount": 374070.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600749",
-            "name": "西藏旅游",
-            "price": 10.59,
-            "pct": -0.7498,
-            "amount": 661875.0,
-            "tradeTime": "2026-12-09T09:28:49+08:00"
-          },
-          {
-            "code": "603402",
-            "name": "陕西旅游",
-            "price": 48.6,
-            "pct": -0.8163,
-            "amount": 772740.0,
-            "tradeTime": "2026-12-09T09:29:20+08:00"
+            "price": 33.65,
+            "pct": -0.7375,
+            "amount": 91183392.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           }
         ],
         "visibleMemberCount": 15,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 12
-      },
-      {
-        "sector": "餐饮",
-        "stockCount": 3,
-        "upCount": 1,
-        "upRatio": 0.3333,
-        "strongCount": 1,
-        "limitLikeCount": 1,
-        "medianPct": 0.0,
-        "averagePct": 3.3235,
-        "amount": 28508535.0,
-        "leaders": [
-          {
-            "code": "000721",
-            "name": "西安饮食",
-            "price": 7.55,
-            "pct": 10.0583,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002186",
-            "name": "全 聚 德",
-            "price": 8.86,
-            "pct": 0.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "605108",
-            "name": "同庆楼",
-            "price": 11.39,
-            "pct": -0.0877,
-            "tradeTime": "2026-12-09T09:28:55+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "000721",
-            "name": "西安饮食",
-            "price": 7.55,
-            "pct": 10.0583,
-            "amount": 26428020.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002186",
-            "name": "全 聚 德",
-            "price": 8.86,
-            "pct": 0.0,
-            "amount": 1553158.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "605108",
-            "name": "同庆楼",
-            "price": 11.39,
-            "pct": -0.0877,
-            "amount": 527357.0,
-            "tradeTime": "2026-12-09T09:28:55+08:00"
-          }
-        ],
-        "visibleMemberCount": 3,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 13
-      },
-      {
-        "sector": "品牌消费电子",
-        "stockCount": 3,
-        "upCount": 1,
-        "upRatio": 0.3333,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.2859,
-        "averagePct": 1.1458,
-        "amount": 11469339.0,
-        "leaders": [
-          {
-            "code": "002955",
-            "name": "鸿合科技",
-            "price": 32.0,
-            "pct": 4.7463,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002841",
-            "name": "视源股份",
-            "price": 41.85,
-            "pct": -0.2859,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "001308",
-            "name": "康冠科技",
-            "price": 20.32,
-            "pct": -1.0229,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "002955",
-            "name": "鸿合科技",
-            "price": 32.0,
-            "pct": 4.7463,
-            "amount": 10147200.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002841",
-            "name": "视源股份",
-            "price": 41.85,
-            "pct": -0.2859,
-            "amount": 749115.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "001308",
-            "name": "康冠科技",
-            "price": 20.32,
-            "pct": -1.0229,
-            "amount": 573024.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "visibleMemberCount": 3,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 14
-      },
-      {
-        "sector": "互联网广告",
-        "stockCount": 13,
-        "upCount": 4,
-        "upRatio": 0.3077,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.6036,
-        "averagePct": -0.205,
-        "amount": 153684416.6,
-        "leaders": [
-          {
-            "code": "002131",
-            "name": "利欧股份",
-            "price": 4.8,
-            "pct": 3.4483,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002115",
-            "name": "三维通信",
-            "price": 8.35,
-            "pct": 1.2121,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600986",
-            "name": "浙文互联",
-            "price": 6.32,
-            "pct": 0.4769,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "002131",
-            "name": "利欧股份",
-            "price": 4.8,
-            "pct": 3.4483,
-            "amount": 140553633.6,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002115",
-            "name": "三维通信",
-            "price": 8.35,
-            "pct": 1.2121,
-            "amount": 2215255.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600986",
-            "name": "浙文互联",
-            "price": 6.32,
-            "pct": 0.4769,
-            "amount": 1219760.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          },
-          {
-            "code": "600358",
-            "name": "国旅联合",
-            "price": 4.61,
-            "pct": 0.2174,
-            "amount": 152130.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
-          },
-          {
-            "code": "002400",
-            "name": "省广集团",
-            "price": 5.74,
-            "pct": -0.3472,
-            "amount": 428204.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600556",
-            "name": "天下秀",
-            "price": 4.06,
-            "pct": -0.4902,
-            "amount": 533484.0,
-            "tradeTime": "2026-12-09T09:29:18+08:00"
-          },
-          {
-            "code": "002291",
-            "name": "遥望科技",
-            "price": 4.94,
-            "pct": -0.6036,
-            "amount": 168948.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002712",
-            "name": "思美传媒",
-            "price": 4.22,
-            "pct": -0.7059,
-            "amount": 333802.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002995",
-            "name": "天地在线",
-            "price": 14.98,
-            "pct": -0.729,
-            "amount": 221704.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002354",
-            "name": "天娱数科",
-            "price": 6.62,
-            "pct": -1.0463,
-            "amount": 2843290.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "605168",
-            "name": "三人行",
-            "price": 38.58,
-            "pct": -1.1783,
-            "amount": 841044.0,
-            "tradeTime": "2026-12-09T09:29:02+08:00"
-          },
-          {
-            "code": "000676",
-            "name": "智度股份",
-            "price": 6.41,
-            "pct": -1.3846,
-            "amount": 1493530.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603598",
-            "name": "引力传媒",
-            "price": 17.96,
-            "pct": -1.5351,
-            "amount": 2679632.0,
-            "tradeTime": "2026-12-09T09:29:16+08:00"
-          }
-        ],
-        "visibleMemberCount": 13,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 15
-      },
-      {
-        "sector": "燃气",
-        "stockCount": 24,
-        "upCount": 7,
-        "upRatio": 0.2917,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.1674,
-        "averagePct": 0.0875,
-        "amount": 26217453.0,
-        "leaders": [
-          {
-            "code": "603080",
-            "name": "新疆火炬",
-            "price": 25.42,
-            "pct": 6.4489,
-            "tradeTime": "2026-12-09T09:29:19+08:00"
-          },
-          {
-            "code": "000593",
-            "name": "德龙汇能",
-            "price": 21.68,
-            "pct": 1.0723,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600903",
-            "name": "贵州燃气",
-            "price": 5.35,
-            "pct": 0.7533,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "603080",
-            "name": "新疆火炬",
-            "price": 25.42,
-            "pct": 6.4489,
-            "amount": 12514266.0,
-            "tradeTime": "2026-12-09T09:29:19+08:00"
-          },
-          {
-            "code": "000593",
-            "name": "德龙汇能",
-            "price": 21.68,
-            "pct": 1.0723,
-            "amount": 3523000.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600903",
-            "name": "贵州燃气",
-            "price": 5.35,
-            "pct": 0.7533,
-            "amount": 923945.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
-          },
-          {
-            "code": "600803",
-            "name": "新奥股份",
-            "price": 21.52,
-            "pct": 0.5138,
-            "amount": 2057312.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
-          },
-          {
-            "code": "001299",
-            "name": "美能能源",
-            "price": 8.1,
-            "pct": 0.3717,
-            "amount": 40500.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603393",
-            "name": "新天然气",
-            "price": 21.2,
-            "pct": 0.2364,
-            "amount": 275600.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
-          },
-          {
-            "code": "605368",
-            "name": "蓝天燃气",
-            "price": 5.91,
-            "pct": 0.1695,
-            "amount": 43143.0,
-            "tradeTime": "2026-12-09T09:29:15+08:00"
-          },
-          {
-            "code": "600333",
-            "name": "长春燃气",
-            "price": 5.23,
-            "pct": 0.0,
-            "amount": 490574.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          },
-          {
-            "code": "601139",
-            "name": "深圳燃气",
-            "price": 6.45,
-            "pct": 0.0,
-            "amount": 301215.0,
-            "tradeTime": "2026-12-09T09:29:18+08:00"
-          },
-          {
-            "code": "002259",
-            "name": "升达林业",
-            "price": 3.38,
-            "pct": 0.0,
-            "amount": 130130.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "605090",
-            "name": "九丰能源",
-            "price": 26.87,
-            "pct": -0.0372,
-            "amount": 534713.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
-          },
-          {
-            "code": "603689",
-            "name": "皖天然气",
-            "price": 7.67,
-            "pct": -0.1302,
-            "amount": 14573.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
-          },
-          {
-            "code": "002700",
-            "name": "万憬能源",
-            "price": 4.88,
-            "pct": -0.2045,
-            "amount": 20984.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002911",
-            "name": "佛燃能源",
-            "price": 12.0,
-            "pct": -0.2494,
-            "amount": 190788.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600635",
-            "name": "大众公用",
-            "price": 3.67,
-            "pct": -0.2717,
-            "amount": 183133.0,
-            "tradeTime": "2026-12-09T09:29:10+08:00"
-          },
-          {
-            "code": "002267",
-            "name": "陕天然气",
-            "price": 6.56,
-            "pct": -0.304,
-            "amount": 98400.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600681",
-            "name": "百川能源",
-            "price": 3.4,
-            "pct": -0.5848,
-            "amount": 28900.0,
-            "tradeTime": "2026-12-09T09:28:58+08:00"
-          },
-          {
-            "code": "000421",
-            "name": "南京公用",
-            "price": 4.65,
-            "pct": -0.641,
-            "amount": 44175.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600956",
-            "name": "新天绿能",
-            "price": 6.15,
-            "pct": -0.6462,
-            "amount": 54120.0,
-            "tradeTime": "2026-12-09T09:29:12+08:00"
-          },
-          {
-            "code": "605169",
-            "name": "洪通燃气",
-            "price": 11.6,
-            "pct": -0.7699,
-            "amount": 22040.0,
-            "tradeTime": "2026-12-09T09:29:00+08:00"
-          }
-        ],
-        "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 16
-      },
-      {
-        "sector": "其他专业工程",
-        "stockCount": 8,
-        "upCount": 2,
-        "upRatio": 0.25,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.1444,
-        "averagePct": 0.285,
-        "amount": 5973118.0,
-        "leaders": [
-          {
-            "code": "603163",
-            "name": "圣晖集成",
-            "price": 59.0,
-            "pct": 3.636,
-            "tradeTime": "2026-12-09T09:29:13+08:00"
-          },
-          {
-            "code": "605289",
-            "name": "罗曼股份",
-            "price": 56.81,
-            "pct": 1.4464,
-            "tradeTime": "2026-12-09T09:29:14+08:00"
-          },
-          {
-            "code": "003001",
-            "name": "中岩大地",
-            "price": 12.41,
-            "pct": 0.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "603163",
-            "name": "圣晖集成",
-            "price": 59.0,
-            "pct": 3.636,
-            "amount": 1091500.0,
-            "tradeTime": "2026-12-09T09:29:13+08:00"
-          },
-          {
-            "code": "605289",
-            "name": "罗曼股份",
-            "price": 56.81,
-            "pct": 1.4464,
-            "amount": 1584999.0,
-            "tradeTime": "2026-12-09T09:29:14+08:00"
-          },
-          {
-            "code": "003001",
-            "name": "中岩大地",
-            "price": 12.41,
-            "pct": 0.0,
-            "amount": 311491.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "601226",
-            "name": "华电科工",
-            "price": 5.26,
-            "pct": 0.0,
-            "amount": 45762.0,
-            "tradeTime": "2026-12-09T09:28:57+08:00"
-          },
-          {
-            "code": "601133",
-            "name": "柏诚股份",
-            "price": 17.26,
-            "pct": -0.2889,
-            "amount": 1613810.0,
-            "tradeTime": "2026-12-09T09:29:17+08:00"
-          },
-          {
-            "code": "601068",
-            "name": "中铝国际",
-            "price": 3.86,
-            "pct": -0.5155,
-            "amount": 101904.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
-          },
-          {
-            "code": "000032",
-            "name": "深桑达Ａ",
-            "price": 10.98,
-            "pct": -0.813,
-            "amount": 1059570.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "605598",
-            "name": "上海港湾",
-            "price": 20.01,
-            "pct": -1.1852,
-            "amount": 164082.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
-          }
-        ],
-        "visibleMemberCount": 8,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 17
-      },
-      {
-        "sector": "住宅开发",
-        "stockCount": 37,
-        "upCount": 8,
-        "upRatio": 0.2162,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.2825,
-        "averagePct": -0.0868,
-        "amount": 81052269.53,
-        "leaders": [
-          {
-            "code": "600173",
-            "name": "卧龙新能",
-            "price": 5.1,
-            "pct": 4.9383,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
-          },
-          {
-            "code": "002208",
-            "name": "合肥城建",
-            "price": 7.77,
-            "pct": 1.3038,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000668",
-            "name": "荣丰控股",
-            "price": 13.45,
-            "pct": 1.0518,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "600173",
-            "name": "卧龙新能",
-            "price": 5.1,
-            "pct": 4.9383,
-            "amount": 4916400.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
-          },
-          {
-            "code": "002208",
-            "name": "合肥城建",
-            "price": 7.77,
-            "pct": 1.3038,
-            "amount": 7083909.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000668",
-            "name": "荣丰控股",
-            "price": 13.45,
-            "pct": 1.0518,
-            "amount": 1445875.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600510",
-            "name": "黑牡丹",
-            "price": 8.27,
-            "pct": 0.7308,
-            "amount": 4516247.0,
-            "tradeTime": "2026-12-09T09:29:01+08:00"
-          },
-          {
-            "code": "001979",
-            "name": "招商蛇口",
-            "price": 7.69,
-            "pct": 0.3916,
-            "amount": 6792861.53,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600665",
-            "name": "天地源",
-            "price": 2.57,
-            "pct": 0.3906,
-            "amount": 3008699.0,
-            "tradeTime": "2026-12-09T09:28:49+08:00"
-          },
-          {
-            "code": "600716",
-            "name": "凤凰股份",
-            "price": 2.88,
-            "pct": 0.3484,
-            "amount": 63648.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
-          },
-          {
-            "code": "600684",
-            "name": "珠江股份",
-            "price": 2.92,
-            "pct": 0.3436,
-            "amount": 182208.0,
-            "tradeTime": "2026-12-09T09:28:57+08:00"
-          },
-          {
-            "code": "000002",
-            "name": "万 科Ａ",
-            "price": 3.08,
-            "pct": 0.0,
-            "amount": 16221436.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600162",
-            "name": "香江控股",
-            "price": 3.56,
-            "pct": 0.0,
-            "amount": 9225384.0,
-            "tradeTime": "2026-12-09T09:29:04+08:00"
-          },
-          {
-            "code": "000573",
-            "name": "粤宏远Ａ",
-            "price": 4.14,
-            "pct": 0.0,
-            "amount": 2270790.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600708",
-            "name": "光明地产",
-            "price": 2.13,
-            "pct": 0.0,
-            "amount": 1861407.0,
-            "tradeTime": "2026-12-09T09:29:02+08:00"
-          },
-          {
-            "code": "600094",
-            "name": "大名城",
-            "price": 4.8,
-            "pct": 0.0,
-            "amount": 502560.0,
-            "tradeTime": "2026-12-09T09:29:08+08:00"
-          },
-          {
-            "code": "600791",
-            "name": "京能置业",
-            "price": 4.98,
-            "pct": 0.0,
-            "amount": 427284.0,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
-          },
-          {
-            "code": "600649",
-            "name": "城投控股",
-            "price": 3.48,
-            "pct": 0.0,
-            "amount": 364704.0,
-            "tradeTime": "2026-12-09T09:29:18+08:00"
-          },
-          {
-            "code": "000736",
-            "name": "中交发展",
-            "price": 3.76,
-            "pct": 0.0,
-            "amount": 223344.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000029",
-            "name": "深深房Ａ",
-            "price": 16.18,
-            "pct": 0.0,
-            "amount": 90608.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000042",
-            "name": "中洲控股",
-            "price": 6.32,
-            "pct": -0.158,
-            "amount": 24648.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000514",
-            "name": "渝 开 发",
-            "price": 3.53,
-            "pct": -0.2825,
-            "amount": 84367.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "600692",
-            "name": "亚通股份",
-            "price": 5.21,
-            "pct": -0.3824,
-            "amount": 35949.0,
-            "tradeTime": "2026-12-09T09:29:02+08:00"
-          }
-        ],
-        "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 18
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 10
       },
       {
         "sector": "其他IT设备",
         "stockCount": 19,
-        "upCount": 4,
-        "upRatio": 0.2105,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.4637,
-        "averagePct": -0.1757,
-        "amount": 349472781.25,
+        "upCount": 11,
+        "upRatio": 0.5789,
+        "strongCount": 2,
+        "limitLikeCount": 1,
+        "medianPct": 0.3455,
+        "averagePct": 1.0188,
+        "amount": 6131426284.82,
         "leaders": [
           {
             "code": "002268",
             "name": "电科网安",
-            "price": 21.44,
-            "pct": 4.7898,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 22.51,
+            "pct": 10.0196,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "603019",
             "name": "中科曙光",
-            "price": 84.5,
-            "pct": 2.2384,
-            "tradeTime": "2026-12-09T09:28:56+08:00"
+            "price": 85.56,
+            "pct": 3.5209,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
             "code": "002912",
             "name": "中新赛克",
-            "price": 22.05,
-            "pct": 0.777,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 22.38,
+            "pct": 2.2852,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "members": [
           {
             "code": "002268",
             "name": "电科网安",
-            "price": 21.44,
-            "pct": 4.7898,
-            "amount": 153486816.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 22.51,
+            "pct": 10.0196,
+            "amount": 2230727432.07,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "603019",
             "name": "中科曙光",
-            "price": 84.5,
-            "pct": 2.2384,
-            "amount": 69518150.0,
-            "tradeTime": "2026-12-09T09:28:56+08:00"
+            "price": 85.56,
+            "pct": 3.5209,
+            "amount": 1431187497.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
             "code": "002912",
             "name": "中新赛克",
-            "price": 22.05,
-            "pct": 0.777,
-            "amount": 1550115.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "000066",
-            "name": "中国长城",
-            "price": 13.31,
-            "pct": 0.2259,
-            "amount": 83295350.93,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603516",
-            "name": "淳中科技",
-            "price": 47.28,
-            "pct": -0.1267,
-            "amount": 1999944.0,
-            "tradeTime": "2026-12-09T09:29:02+08:00"
-          },
-          {
-            "code": "603496",
-            "name": "恒为科技",
-            "price": 22.27,
-            "pct": -0.224,
-            "amount": 4231300.0,
-            "tradeTime": "2026-12-09T09:28:58+08:00"
-          },
-          {
-            "code": "600100",
-            "name": "同方股份",
-            "price": 6.34,
-            "pct": -0.3145,
-            "amount": 583914.0,
-            "tradeTime": "2026-12-09T09:29:11+08:00"
-          },
-          {
-            "code": "603660",
-            "name": "苏州科达",
-            "price": 7.66,
-            "pct": -0.3901,
-            "amount": 393724.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
-          },
-          {
-            "code": "000997",
-            "name": "新 大 陆",
-            "price": 17.51,
-            "pct": -0.4548,
-            "amount": 1292238.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603106",
-            "name": "恒银科技",
-            "price": 6.44,
-            "pct": -0.4637,
-            "amount": 195132.0,
-            "tradeTime": "2026-12-09T09:28:53+08:00"
+            "price": 22.38,
+            "pct": 2.2852,
+            "amount": 49060106.8,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "002180",
             "name": "奔图科技",
-            "price": 14.94,
-            "pct": -0.4664,
-            "amount": 135954.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 15.26,
+            "pct": 1.6656,
+            "amount": 26055057.52,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "001229",
-            "name": "魅视科技",
-            "price": 29.17,
-            "pct": -0.5455,
-            "amount": 449218.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000066",
+            "name": "中国长城",
+            "price": 13.49,
+            "pct": 1.5813,
+            "amount": 1389850621.8,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002376",
-            "name": "新北洋",
-            "price": 5.85,
-            "pct": -0.6791,
-            "amount": 546390.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000997",
+            "name": "新 大 陆",
+            "price": 17.85,
+            "pct": 1.4781,
+            "amount": 56384426.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "000938",
-            "name": "紫光股份",
-            "price": 25.84,
-            "pct": -0.8061,
-            "amount": 18239758.32,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603106",
+            "name": "恒银科技",
+            "price": 6.54,
+            "pct": 1.0819,
+            "amount": 8783796.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
             "code": "000977",
             "name": "浪潮信息",
-            "price": 48.21,
-            "pct": -0.9248,
-            "amount": 7318278.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 48.91,
+            "pct": 0.5138,
+            "amount": 279597955.5,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
             "code": "002970",
             "name": "锐明技术",
-            "price": 30.0,
-            "pct": -1.088,
-            "amount": 183000.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 30.48,
+            "pct": 0.4946,
+            "amount": 9716054.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "000938",
+            "name": "紫光股份",
+            "price": 26.14,
+            "pct": 0.3455,
+            "amount": 334883913.13,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002376",
+            "name": "新北洋",
+            "price": 5.9,
+            "pct": 0.1698,
+            "amount": 11735320.72,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600100",
+            "name": "同方股份",
+            "price": 6.36,
+            "pct": 0.0,
+            "amount": 23071015.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
             "code": "001339",
             "name": "智微智能",
-            "price": 57.71,
-            "pct": -1.2153,
-            "amount": 2995149.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 58.32,
+            "pct": -0.1712,
+            "amount": 85785594.16,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
             "code": "002577",
             "name": "雷柏科技",
-            "price": 16.75,
-            "pct": -1.8171,
-            "amount": 130650.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 17.03,
+            "pct": -0.1758,
+            "amount": 5357593.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603496",
+            "name": "恒为科技",
+            "price": 22.26,
+            "pct": -0.2688,
+            "amount": 65129600.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "603660",
+            "name": "苏州科达",
+            "price": 7.65,
+            "pct": -0.5202,
+            "amount": 15308381.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603516",
+            "name": "淳中科技",
+            "price": 47.08,
+            "pct": -0.5492,
+            "amount": 43951557.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "001229",
+            "name": "魅视科技",
+            "price": 29.03,
+            "pct": -1.0228,
+            "amount": 11249782.1,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
             "code": "002152",
             "name": "广电运通",
-            "price": 9.0,
-            "pct": -1.8539,
-            "amount": 2927700.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "price": 9.07,
+            "pct": -1.0905,
+            "amount": 53590582.02,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "visibleMemberCount": 19,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 19
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 11
       },
       {
-        "sector": "线缆部件及其他",
-        "stockCount": 29,
-        "upCount": 6,
-        "upRatio": 0.2069,
+        "sector": "印刷包装机械",
+        "stockCount": 4,
+        "upCount": 4,
+        "upRatio": 1.0,
         "strongCount": 1,
         "limitLikeCount": 0,
-        "medianPct": -0.3077,
-        "averagePct": 0.0754,
-        "amount": 62414146.0,
+        "medianPct": 0.5263,
+        "averagePct": 1.396,
+        "amount": 118842377.57,
         "leaders": [
           {
-            "code": "002692",
-            "name": "远程股份",
-            "price": 3.86,
-            "pct": 4.607,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "001256",
+            "name": "炜冈科技",
+            "price": 17.63,
+            "pct": 4.4431,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "605222",
-            "name": "起帆电缆",
-            "price": 21.76,
-            "pct": 2.8842,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
+            "code": "002611",
+            "name": "东方精工",
+            "price": 12.92,
+            "pct": 0.8587,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "603577",
-            "name": "汇金通",
-            "price": 7.83,
-            "pct": 2.4869,
-            "tradeTime": "2026-12-09T09:29:15+08:00"
+            "code": "603901",
+            "name": "永创智能",
+            "price": 10.34,
+            "pct": 0.1938,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           }
         ],
         "members": [
           {
-            "code": "002692",
-            "name": "远程股份",
-            "price": 3.86,
-            "pct": 4.607,
-            "amount": 6166736.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "001256",
+            "name": "炜冈科技",
+            "price": 17.63,
+            "pct": 4.4431,
+            "amount": 28417215.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "605222",
-            "name": "起帆电缆",
-            "price": 21.76,
-            "pct": 2.8842,
-            "amount": 1886592.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
+            "code": "002611",
+            "name": "东方精工",
+            "price": 12.92,
+            "pct": 0.8587,
+            "amount": 50801122.57,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "603577",
-            "name": "汇金通",
-            "price": 7.83,
-            "pct": 2.4869,
-            "amount": 57159.0,
-            "tradeTime": "2026-12-09T09:29:15+08:00"
+            "code": "603901",
+            "name": "永创智能",
+            "price": 10.34,
+            "pct": 0.1938,
+            "amount": 35140292.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "001255",
-            "name": "博菲电气",
-            "price": 28.5,
-            "pct": 2.1505,
-            "amount": 35183250.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603897",
-            "name": "长城科技",
-            "price": 25.31,
-            "pct": 0.4764,
-            "amount": 5952912.0,
-            "tradeTime": "2026-12-09T09:29:18+08:00"
-          },
-          {
-            "code": "002560",
-            "name": "通达股份",
-            "price": 5.25,
-            "pct": 0.1908,
-            "amount": 393750.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002300",
-            "name": "太阳电缆",
-            "price": 6.62,
-            "pct": 0.0,
-            "amount": 939378.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603606",
-            "name": "东方电缆",
-            "price": 34.82,
-            "pct": 0.0,
-            "amount": 755594.0,
-            "tradeTime": "2026-12-09T09:28:51+08:00"
-          },
-          {
-            "code": "002533",
-            "name": "金杯电工",
-            "price": 10.61,
-            "pct": 0.0,
-            "amount": 431827.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002498",
-            "name": "汉缆股份",
-            "price": 5.07,
-            "pct": 0.0,
-            "amount": 379236.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "601700",
-            "name": "风范股份",
-            "price": 4.9,
-            "pct": 0.0,
-            "amount": 188650.0,
-            "tradeTime": "2026-12-09T09:28:52+08:00"
-          },
-          {
-            "code": "000720",
-            "name": "新能泰山",
-            "price": 3.0,
-            "pct": 0.0,
-            "amount": 54000.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002451",
-            "name": "摩恩电气",
-            "price": 6.07,
-            "pct": 0.0,
-            "amount": 20638.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603530",
-            "name": "神马电力",
-            "price": 35.09,
-            "pct": -0.2558,
-            "amount": 98252.0,
-            "tradeTime": "2026-12-09T09:29:05+08:00"
-          },
-          {
-            "code": "002879",
-            "name": "长缆科技",
-            "price": 12.96,
-            "pct": -0.3077,
-            "amount": 88128.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603333",
-            "name": "福华尚纬",
-            "price": 7.59,
-            "pct": -0.3937,
-            "amount": 82731.0,
-            "tradeTime": "2026-12-09T09:29:05+08:00"
-          },
-          {
-            "code": "600973",
-            "name": "宝胜股份",
-            "price": 5.03,
-            "pct": -0.396,
-            "amount": 161463.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
-          },
-          {
-            "code": "002276",
-            "name": "万马股份",
-            "price": 8.72,
-            "pct": -0.4566,
-            "amount": 67144.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002606",
-            "name": "大连电瓷",
-            "price": 11.48,
-            "pct": -0.5199,
-            "amount": 388024.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002617",
-            "name": "露笑科技",
-            "price": 5.23,
-            "pct": -0.5703,
-            "amount": 1687721.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002209",
+            "name": "达 意 隆",
+            "price": 11.32,
+            "pct": 0.0884,
+            "amount": 4483748.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
-        "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 20
+        "visibleMemberCount": 4,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 12
       },
       {
-        "sector": "动物保健",
-        "stockCount": 5,
-        "upCount": 1,
-        "upRatio": 0.2,
+        "sector": "系统设备",
+        "stockCount": 4,
+        "upCount": 3,
+        "upRatio": 0.75,
         "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.2358,
-        "averagePct": 0.6759,
-        "amount": 7809814.0,
+        "limitLikeCount": 1,
+        "medianPct": 0.5248,
+        "averagePct": 2.4132,
+        "amount": 1271741453.34,
         "leaders": [
           {
-            "code": "002868",
-            "name": "绿康生化",
-            "price": 20.79,
-            "pct": 4.2105,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600198",
+            "name": "大唐电信",
+            "price": 8.26,
+            "pct": 9.9867,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "603739",
-            "name": "蔚蓝生物",
-            "price": 11.5,
-            "pct": 0.0,
-            "tradeTime": "2026-12-09T09:29:19+08:00"
+            "code": "600498",
+            "name": "烽火通信",
+            "price": 29.76,
+            "pct": 0.5405,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002688",
-            "name": "金河生物",
-            "price": 4.23,
-            "pct": -0.2358,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000063",
+            "name": "中兴通讯",
+            "price": 27.64,
+            "pct": 0.5091,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           }
         ],
         "members": [
           {
-            "code": "002868",
-            "name": "绿康生化",
-            "price": 20.79,
-            "pct": 4.2105,
-            "amount": 6584193.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600198",
+            "name": "大唐电信",
+            "price": 8.26,
+            "pct": 9.9867,
+            "amount": 447121162.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "603739",
-            "name": "蔚蓝生物",
-            "price": 11.5,
-            "pct": 0.0,
-            "amount": 778550.0,
-            "tradeTime": "2026-12-09T09:29:19+08:00"
+            "code": "600498",
+            "name": "烽火通信",
+            "price": 29.76,
+            "pct": 0.5405,
+            "amount": 329069776.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "002688",
-            "name": "金河生物",
-            "price": 4.23,
-            "pct": -0.2358,
-            "amount": 63027.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000063",
+            "name": "中兴通讯",
+            "price": 27.64,
+            "pct": 0.5091,
+            "amount": 219035902.99,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600201",
-            "name": "生物股份",
-            "price": 12.38,
-            "pct": -0.2417,
-            "amount": 316928.0,
-            "tradeTime": "2026-12-09T09:29:11+08:00"
-          },
-          {
-            "code": "600195",
-            "name": "中牧股份",
-            "price": 5.64,
-            "pct": -0.3534,
-            "amount": 67116.0,
-            "tradeTime": "2026-12-09T09:29:13+08:00"
+            "code": "002396",
+            "name": "星网锐捷",
+            "price": 24.95,
+            "pct": -1.3834,
+            "amount": 276514612.35,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           }
         ],
-        "visibleMemberCount": 5,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 21
+        "visibleMemberCount": 4,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 13
       },
       {
-        "sector": "水泥制品",
-        "stockCount": 5,
-        "upCount": 1,
-        "upRatio": 0.2,
-        "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.2571,
-        "averagePct": 0.4082,
-        "amount": 2605063.0,
-        "leaders": [
-          {
-            "code": "605122",
-            "name": "四方新材",
-            "price": 11.93,
-            "pct": 4.2832,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
-          },
-          {
-            "code": "002302",
-            "name": "西部建设",
-            "price": 4.0,
-            "pct": -0.2494,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603616",
-            "name": "韩建河山",
-            "price": 3.88,
-            "pct": -0.2571,
-            "tradeTime": "2026-12-09T09:28:55+08:00"
-          }
-        ],
-        "members": [
-          {
-            "code": "605122",
-            "name": "四方新材",
-            "price": 11.93,
-            "pct": 4.2832,
-            "amount": 1754903.0,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
-          },
-          {
-            "code": "002302",
-            "name": "西部建设",
-            "price": 4.0,
-            "pct": -0.2494,
-            "amount": 33200.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "603616",
-            "name": "韩建河山",
-            "price": 3.88,
-            "pct": -0.2571,
-            "amount": 703444.0,
-            "tradeTime": "2026-12-09T09:28:55+08:00"
-          },
-          {
-            "code": "003037",
-            "name": "三和管桩",
-            "price": 4.72,
-            "pct": -0.8403,
-            "amount": 93928.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          },
-          {
-            "code": "002671",
-            "name": "龙泉股份",
-            "price": 3.32,
-            "pct": -0.8955,
-            "amount": 19588.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
-          }
-        ],
-        "visibleMemberCount": 5,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 22
-      },
-      {
-        "sector": "其他金属",
+        "sector": "机床制造",
         "stockCount": 11,
-        "upCount": 2,
-        "upRatio": 0.1818,
+        "upCount": 8,
+        "upRatio": 0.7273,
         "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.7692,
-        "averagePct": -0.3471,
-        "amount": 52439083.0,
+        "limitLikeCount": 1,
+        "medianPct": 0.5391,
+        "averagePct": 1.3612,
+        "amount": 930780143.51,
         "leaders": [
           {
-            "code": "603663",
-            "name": "三祥新材",
-            "price": 30.58,
-            "pct": 3.3457,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "002520",
+            "name": "日发精机",
+            "price": 7.33,
+            "pct": 10.0601,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "001280",
-            "name": "中国铀业",
-            "price": 51.8,
-            "pct": 1.0337,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000837",
+            "name": "秦川机床",
+            "price": 9.94,
+            "pct": 2.4742,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "000629",
-            "name": "钒钛股份",
-            "price": 2.53,
-            "pct": 0.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "003025",
+            "name": "思进智能",
+            "price": 10.78,
+            "pct": 1.8904,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "members": [
           {
-            "code": "603663",
-            "name": "三祥新材",
-            "price": 30.58,
-            "pct": 3.3457,
-            "amount": 8027250.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "002520",
+            "name": "日发精机",
+            "price": 7.33,
+            "pct": 10.0601,
+            "amount": 309416760.88,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "001280",
-            "name": "中国铀业",
-            "price": 51.8,
-            "pct": 1.0337,
-            "amount": 10738140.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000837",
+            "name": "秦川机床",
+            "price": 9.94,
+            "pct": 2.4742,
+            "amount": 96020167.5,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "000629",
-            "name": "钒钛股份",
-            "price": 2.53,
-            "pct": 0.0,
-            "amount": 250976.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "003025",
+            "name": "思进智能",
+            "price": 10.78,
+            "pct": 1.8904,
+            "amount": 7847404.43,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "600301",
-            "name": "华锡有色",
-            "price": 45.32,
-            "pct": -0.4831,
-            "amount": 870144.0,
-            "tradeTime": "2026-12-09T09:29:09+08:00"
+            "code": "603088",
+            "name": "宁波精达",
+            "price": 9.54,
+            "pct": 1.1665,
+            "amount": 30638456.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "002182",
-            "name": "宝武镁业",
-            "price": 9.41,
-            "pct": -0.6336,
-            "amount": 123271.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002903",
+            "name": "宇环数控",
+            "price": 20.43,
+            "pct": 1.0386,
+            "amount": 12855150.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600281",
-            "name": "华阳新材",
-            "price": 3.87,
-            "pct": -0.7692,
-            "amount": 568503.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "002559",
+            "name": "亚威股份",
+            "price": 7.46,
+            "pct": 0.5391,
+            "amount": 7189789.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "000962",
-            "name": "东方钽业",
-            "price": 35.86,
-            "pct": -0.8022,
-            "amount": 3026584.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "601882",
+            "name": "海天精工",
+            "price": 19.52,
+            "pct": 0.4632,
+            "amount": 9902594.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002167",
-            "name": "东方锆业",
-            "price": 11.74,
-            "pct": -0.9283,
-            "amount": 617524.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002943",
+            "name": "宇晶股份",
+            "price": 27.48,
+            "pct": 0.1093,
+            "amount": 35397837.12,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           },
           {
-            "code": "600459",
-            "name": "贵研铂业",
-            "price": 15.16,
-            "pct": -1.0444,
-            "amount": 707972.0,
-            "tradeTime": "2026-12-09T09:28:50+08:00"
+            "code": "002248",
+            "name": "华东数控",
+            "price": 9.37,
+            "pct": -0.4251,
+            "amount": 23720386.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "000960",
-            "name": "锡业股份",
-            "price": 21.57,
-            "pct": -1.2363,
-            "amount": 13282806.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002685",
+            "name": "华东重机",
+            "price": 8.37,
+            "pct": -0.9467,
+            "amount": 337435274.58,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002428",
-            "name": "云南锗业",
-            "price": 70.5,
-            "pct": -2.3004,
-            "amount": 14225913.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "000410",
+            "name": "沈阳机床",
+            "price": 5.65,
+            "pct": -1.3962,
+            "amount": 60356324.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           }
         ],
         "visibleMemberCount": 11,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
-        "rank": 23
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 14
       },
       {
-        "sector": "能源及重型设备",
-        "stockCount": 30,
-        "upCount": 5,
-        "upRatio": 0.1667,
+        "sector": "冰洗",
+        "stockCount": 6,
+        "upCount": 4,
+        "upRatio": 0.6667,
         "strongCount": 1,
-        "limitLikeCount": 0,
-        "medianPct": -0.369,
-        "averagePct": -0.0805,
-        "amount": 46775144.2,
+        "limitLikeCount": 1,
+        "medianPct": 0.2639,
+        "averagePct": 1.565,
+        "amount": 367580735.32,
         "leaders": [
           {
-            "code": "603169",
-            "name": "兰石重装",
-            "price": 6.49,
-            "pct": 7.2727,
-            "tradeTime": "2026-12-09T09:29:16+08:00"
+            "code": "000521",
+            "name": "长虹美菱",
+            "price": 6.68,
+            "pct": 10.0494,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603036",
-            "name": "如通股份",
-            "price": 15.49,
-            "pct": 2.787,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
+            "code": "002668",
+            "name": "TCL智家",
+            "price": 9.96,
+            "pct": 0.6061,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "001277",
-            "name": "速达股份",
-            "price": 24.65,
-            "pct": 0.4482,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600983",
+            "name": "惠而浦",
+            "price": 9.46,
+            "pct": 0.4246,
+            "tradeTime": "2026-12-09T09:42:38+08:00"
           }
         ],
         "members": [
           {
-            "code": "603169",
-            "name": "兰石重装",
-            "price": 6.49,
-            "pct": 7.2727,
-            "amount": 26424684.0,
-            "tradeTime": "2026-12-09T09:29:16+08:00"
+            "code": "000521",
+            "name": "长虹美菱",
+            "price": 6.68,
+            "pct": 10.0494,
+            "amount": 224352536.12,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603036",
-            "name": "如通股份",
-            "price": 15.49,
-            "pct": 2.787,
-            "amount": 2473753.0,
-            "tradeTime": "2026-12-09T09:29:07+08:00"
+            "code": "002668",
+            "name": "TCL智家",
+            "price": 9.96,
+            "pct": 0.6061,
+            "amount": 16252649.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "001277",
-            "name": "速达股份",
-            "price": 24.65,
-            "pct": 0.4482,
-            "amount": 162690.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600983",
+            "name": "惠而浦",
+            "price": 9.46,
+            "pct": 0.4246,
+            "amount": 33448154.0,
+            "tradeTime": "2026-12-09T09:42:38+08:00"
           },
           {
-            "code": "603800",
-            "name": "洪田股份",
-            "price": 32.66,
-            "pct": 0.3996,
-            "amount": 264546.0,
-            "tradeTime": "2026-12-09T09:28:59+08:00"
+            "code": "001387",
+            "name": "雪祺电气",
+            "price": 9.71,
+            "pct": 0.1031,
+            "amount": 5534112.2,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603325",
-            "name": "博隆技术",
-            "price": 45.88,
-            "pct": 0.0436,
-            "amount": 18352.0,
-            "tradeTime": "2026-12-09T09:29:02+08:00"
+            "code": "600690",
+            "name": "海尔智家",
+            "price": 22.7,
+            "pct": -0.4822,
+            "amount": 74216425.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "600320",
-            "name": "振华重工",
-            "price": 4.31,
+            "code": "600336",
+            "name": "澳柯玛",
+            "price": 5.27,
+            "pct": -1.3109,
+            "amount": 13776859.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          }
+        ],
+        "visibleMemberCount": 6,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 15
+      },
+      {
+        "sector": "其他通信设备",
+        "stockCount": 8,
+        "upCount": 5,
+        "upRatio": 0.625,
+        "strongCount": 1,
+        "limitLikeCount": 0,
+        "medianPct": 0.6407,
+        "averagePct": 1.3655,
+        "amount": 453936760.48,
+        "leaders": [
+          {
+            "code": "600776",
+            "name": "东方通信",
+            "price": 12.04,
+            "pct": 7.5,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002161",
+            "name": "远 望 谷",
+            "price": 5.02,
+            "pct": 1.4141,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002583",
+            "name": "海能达",
+            "price": 8.72,
+            "pct": 1.0429,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "600776",
+            "name": "东方通信",
+            "price": 12.04,
+            "pct": 7.5,
+            "amount": 160611597.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002161",
+            "name": "远 望 谷",
+            "price": 5.02,
+            "pct": 1.4141,
+            "amount": 113209579.88,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002583",
+            "name": "海能达",
+            "price": 8.72,
+            "pct": 1.0429,
+            "amount": 95255922.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603421",
+            "name": "鼎信通讯",
+            "price": 5.47,
+            "pct": 0.9225,
+            "amount": 13280334.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "002796",
+            "name": "世嘉科技",
+            "price": 16.78,
+            "pct": 0.3589,
+            "amount": 18186754.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002383",
+            "name": "合众思壮",
+            "price": 6.38,
             "pct": 0.0,
-            "amount": 470221.0,
-            "tradeTime": "2026-12-09T09:29:17+08:00"
+            "amount": 13853235.6,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601798",
-            "name": "蓝科高新",
-            "price": 6.47,
+            "code": "002296",
+            "name": "辉煌科技",
+            "price": 8.22,
             "pct": 0.0,
-            "amount": 93168.0,
-            "tradeTime": "2026-12-09T09:29:00+08:00"
+            "amount": 9032169.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "603966",
-            "name": "法兰泰克",
-            "price": 6.64,
+            "code": "600345",
+            "name": "长江通信",
+            "price": 34.86,
+            "pct": -0.3146,
+            "amount": 30507169.0,
+            "tradeTime": "2026-12-09T09:42:32+08:00"
+          }
+        ],
+        "visibleMemberCount": 8,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 16
+      },
+      {
+        "sector": "大气治理",
+        "stockCount": 5,
+        "upCount": 3,
+        "upRatio": 0.6,
+        "strongCount": 1,
+        "limitLikeCount": 0,
+        "medianPct": 0.6361,
+        "averagePct": 0.6813,
+        "amount": 178811485.58,
+        "leaders": [
+          {
+            "code": "002549",
+            "name": "凯美特气",
+            "price": 11.45,
+            "pct": 3.9964,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603315",
+            "name": "福鞍股份",
+            "price": 8.29,
+            "pct": 0.729,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603177",
+            "name": "德创环保",
+            "price": 7.91,
+            "pct": 0.6361,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "002549",
+            "name": "凯美特气",
+            "price": 11.45,
+            "pct": 3.9964,
+            "amount": 119828464.58,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603315",
+            "name": "福鞍股份",
+            "price": 8.29,
+            "pct": 0.729,
+            "amount": 32717962.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603177",
+            "name": "德创环保",
+            "price": 7.91,
+            "pct": 0.6361,
+            "amount": 7790628.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "003027",
+            "name": "同兴科技",
+            "price": 12.75,
+            "pct": -0.7009,
+            "amount": 3264776.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600133",
+            "name": "东湖高新",
+            "price": 6.3,
+            "pct": -1.2539,
+            "amount": 15209655.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          }
+        ],
+        "visibleMemberCount": 5,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 17
+      },
+      {
+        "sector": "工程机械零件",
+        "stockCount": 5,
+        "upCount": 3,
+        "upRatio": 0.6,
+        "strongCount": 1,
+        "limitLikeCount": 0,
+        "medianPct": 0.3484,
+        "averagePct": 0.8383,
+        "amount": 248509839.76,
+        "leaders": [
+          {
+            "code": "601100",
+            "name": "恒立液压",
+            "price": 103.25,
+            "pct": 4.1246,
+            "tradeTime": "2026-12-09T09:42:32+08:00"
+          },
+          {
+            "code": "605389",
+            "name": "长龄液压",
+            "price": 60.43,
+            "pct": 0.4655,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603638",
+            "name": "艾迪精密",
+            "price": 17.28,
+            "pct": 0.3484,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "601100",
+            "name": "恒立液压",
+            "price": 103.25,
+            "pct": 4.1246,
+            "amount": 219986475.0,
+            "tradeTime": "2026-12-09T09:42:32+08:00"
+          },
+          {
+            "code": "605389",
+            "name": "长龄液压",
+            "price": 60.43,
+            "pct": 0.4655,
+            "amount": 5855160.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603638",
+            "name": "艾迪精密",
+            "price": 17.28,
+            "pct": 0.3484,
+            "amount": 9662051.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "001239",
+            "name": "永达股份",
+            "price": 11.39,
             "pct": 0.0,
-            "amount": 77024.0,
-            "tradeTime": "2026-12-09T09:29:05+08:00"
+            "amount": 3901918.76,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601717",
-            "name": "中创智领",
-            "price": 15.77,
-            "pct": -0.0634,
-            "amount": 663917.0,
-            "tradeTime": "2026-12-09T09:28:52+08:00"
+            "code": "001226",
+            "name": "拓山重工",
+            "price": 41.18,
+            "pct": -0.7472,
+            "amount": 9104235.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "visibleMemberCount": 5,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 18
+      },
+      {
+        "sector": "机器人",
+        "stockCount": 3,
+        "upCount": 3,
+        "upRatio": 1.0,
+        "strongCount": 0,
+        "limitLikeCount": 0,
+        "medianPct": 1.3639,
+        "averagePct": 1.3094,
+        "amount": 259378958.39,
+        "leaders": [
+          {
+            "code": "600215",
+            "name": "派斯林",
+            "price": 5.64,
+            "pct": 2.1739,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "002730",
-            "name": "电光科技",
-            "price": 14.79,
-            "pct": -0.0676,
-            "amount": 158253.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603666",
+            "name": "亿嘉和",
+            "price": 30.47,
+            "pct": 1.3639,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "603012",
-            "name": "创力集团",
-            "price": 6.02,
-            "pct": -0.1658,
-            "amount": 139062.0,
-            "tradeTime": "2026-12-09T09:28:58+08:00"
+            "code": "002747",
+            "name": "埃斯顿",
+            "price": 28.3,
+            "pct": 0.3902,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "600215",
+            "name": "派斯林",
+            "price": 5.64,
+            "pct": 2.1739,
+            "amount": 10281275.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "603391",
-            "name": "力聚热能",
-            "price": 56.77,
-            "pct": -0.2109,
-            "amount": 17031.0,
-            "tradeTime": "2026-12-09T09:29:17+08:00"
+            "code": "603666",
+            "name": "亿嘉和",
+            "price": 30.47,
+            "pct": 1.3639,
+            "amount": 65000774.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
           },
           {
-            "code": "000852",
-            "name": "石化机械",
-            "price": 4.63,
-            "pct": -0.2155,
-            "amount": 26391.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "002747",
+            "name": "埃斯顿",
+            "price": 28.3,
+            "pct": 0.3902,
+            "amount": 184096909.39,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          }
+        ],
+        "visibleMemberCount": 3,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 19
+      },
+      {
+        "sector": "汽车电子电气系统",
+        "stockCount": 20,
+        "upCount": 17,
+        "upRatio": 0.85,
+        "strongCount": 0,
+        "limitLikeCount": 0,
+        "medianPct": 0.8185,
+        "averagePct": 0.8028,
+        "amount": 644964384.38,
+        "leaders": [
+          {
+            "code": "002664",
+            "name": "信质集团",
+            "price": 12.58,
+            "pct": 2.2764,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601608",
-            "name": "中信重工",
-            "price": 4.25,
-            "pct": -0.2347,
-            "amount": 191675.0,
-            "tradeTime": "2026-12-09T09:29:18+08:00"
+            "code": "002766",
+            "name": "索菱股份",
+            "price": 3.85,
+            "pct": 2.122,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "600582",
-            "name": "天地科技",
-            "price": 5.4,
-            "pct": -0.369,
-            "amount": 285120.0,
-            "tradeTime": "2026-12-09T09:28:58+08:00"
+            "code": "600699",
+            "name": "均胜电子",
+            "price": 19.23,
+            "pct": 1.6385,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "002664",
+            "name": "信质集团",
+            "price": 12.58,
+            "pct": 2.2764,
+            "amount": 13693387.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "601106",
-            "name": "中国一重",
-            "price": 2.7,
-            "pct": -0.369,
-            "amount": 230850.0,
-            "tradeTime": "2026-12-09T09:29:13+08:00"
+            "code": "002766",
+            "name": "索菱股份",
+            "price": 3.85,
+            "pct": 2.122,
+            "amount": 8985605.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
           },
           {
-            "code": "002204",
-            "name": "大连重工",
-            "price": 4.54,
-            "pct": -0.4386,
-            "amount": 130298.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "600699",
+            "name": "均胜电子",
+            "price": 19.23,
+            "pct": 1.6385,
+            "amount": 134741440.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "002353",
-            "name": "杰瑞股份",
-            "price": 70.3,
-            "pct": -0.5376,
-            "amount": 4462222.2,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603390",
+            "name": "通达电气",
+            "price": 9.11,
+            "pct": 1.3348,
+            "amount": 5078149.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "600397",
-            "name": "江钨装备",
-            "price": 12.01,
-            "pct": -0.5795,
-            "amount": 1382351.0,
-            "tradeTime": "2026-12-09T09:29:03+08:00"
+            "code": "603786",
+            "name": "科博达",
+            "price": 36.95,
+            "pct": 1.2329,
+            "amount": 15220056.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
           },
           {
-            "code": "002278",
-            "name": "神开股份",
-            "price": 6.35,
-            "pct": -0.626,
-            "amount": 406400.0,
-            "tradeTime": "2026-12-09T09:25:00+08:00"
+            "code": "603179",
+            "name": "新泉股份",
+            "price": 43.57,
+            "pct": 1.1374,
+            "amount": 172047292.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "605333",
+            "name": "沪光股份",
+            "price": 15.16,
+            "pct": 1.1341,
+            "amount": 7638766.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603293",
+            "name": "埃泰克",
+            "price": 26.37,
+            "pct": 1.112,
+            "amount": 3910982.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603197",
+            "name": "保隆科技",
+            "price": 24.2,
+            "pct": 1.0017,
+            "amount": 10742251.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603960",
+            "name": "克来机电",
+            "price": 17.31,
+            "pct": 0.9329,
+            "amount": 128195661.0,
+            "tradeTime": "2026-12-09T09:42:37+08:00"
+          },
+          {
+            "code": "002920",
+            "name": "德赛西威",
+            "price": 75.81,
+            "pct": 0.704,
+            "amount": 46417616.55,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "002813",
+            "name": "路畅科技",
+            "price": 22.58,
+            "pct": 0.6239,
+            "amount": 4047975.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002906",
+            "name": "华阳集团",
+            "price": 22.69,
+            "pct": 0.5762,
+            "amount": 15977351.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603633",
+            "name": "徕木股份",
+            "price": 5.74,
+            "pct": 0.3497,
+            "amount": 26171823.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "605005",
+            "name": "合兴股份",
+            "price": 13.68,
+            "pct": 0.2933,
+            "amount": 2115679.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "001365",
+            "name": "天海电子",
+            "price": 25.96,
+            "pct": 0.193,
+            "amount": 8187458.63,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "000901",
+            "name": "航天科技",
+            "price": 12.28,
+            "pct": 0.0815,
+            "amount": 32402505.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "603202",
+            "name": "天有为",
+            "price": 46.62,
+            "pct": 0.0,
+            "amount": 3157443.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "002454",
+            "name": "松芝股份",
+            "price": 4.21,
+            "pct": 0.0,
+            "amount": 3031081.2,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603023",
+            "name": "威帝股份",
+            "price": 2.89,
+            "pct": -0.6873,
+            "amount": 3201863.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
           }
         ],
         "visibleMemberCount": 20,
-        "tier": 3,
-        "nextSessionObservation": "仅留档：当前不是强势板块观察方向。",
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 20
+      },
+      {
+        "sector": "发行院线",
+        "stockCount": 6,
+        "upCount": 5,
+        "upRatio": 0.8333,
+        "strongCount": 0,
+        "limitLikeCount": 0,
+        "medianPct": 1.0712,
+        "averagePct": 1.2164,
+        "amount": 302360605.71,
+        "leaders": [
+          {
+            "code": "603103",
+            "name": "横店影视",
+            "price": 16.47,
+            "pct": 2.6168,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "601595",
+            "name": "上海电影",
+            "price": 29.28,
+            "pct": 2.521,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "002905",
+            "name": "金逸影视",
+            "price": 7.91,
+            "pct": 1.2804,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "603103",
+            "name": "横店影视",
+            "price": 16.47,
+            "pct": 2.6168,
+            "amount": 36392797.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "601595",
+            "name": "上海电影",
+            "price": 29.28,
+            "pct": 2.521,
+            "amount": 66091551.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "002905",
+            "name": "金逸影视",
+            "price": 7.91,
+            "pct": 1.2804,
+            "amount": 10463770.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "600977",
+            "name": "中国电影",
+            "price": 15.21,
+            "pct": 0.8621,
+            "amount": 81958929.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "002739",
+            "name": "儒意电影",
+            "price": 9.98,
+            "pct": 0.4024,
+            "amount": 54112409.71,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "001330",
+            "name": "博纳影业",
+            "price": 5.18,
+            "pct": -0.3846,
+            "amount": 53341149.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          }
+        ],
+        "visibleMemberCount": 6,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 21
+      },
+      {
+        "sector": "功率半导体",
+        "stockCount": 4,
+        "upCount": 3,
+        "upRatio": 0.75,
+        "strongCount": 0,
+        "limitLikeCount": 0,
+        "medianPct": 0.761,
+        "averagePct": 0.3719,
+        "amount": 1680019134.0,
+        "leaders": [
+          {
+            "code": "600460",
+            "name": "士兰微",
+            "price": 24.95,
+            "pct": 1.8783,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "600360",
+            "name": "华微电子",
+            "price": 9.71,
+            "pct": 1.357,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "603290",
+            "name": "斯达半导",
+            "price": 66.81,
+            "pct": 0.1649,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "600460",
+            "name": "士兰微",
+            "price": 24.95,
+            "pct": 1.8783,
+            "amount": 1062207112.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "600360",
+            "name": "华微电子",
+            "price": 9.71,
+            "pct": 1.357,
+            "amount": 360436832.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "603290",
+            "name": "斯达半导",
+            "price": 66.81,
+            "pct": 0.1649,
+            "amount": 53022379.0,
+            "tradeTime": "2026-12-09T09:42:34+08:00"
+          },
+          {
+            "code": "605111",
+            "name": "新洁能",
+            "price": 35.9,
+            "pct": -1.9126,
+            "amount": 204352811.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          }
+        ],
+        "visibleMemberCount": 4,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 22
+      },
+      {
+        "sector": "清洁小家电",
+        "stockCount": 4,
+        "upCount": 3,
+        "upRatio": 0.75,
+        "strongCount": 0,
+        "limitLikeCount": 0,
+        "medianPct": 0.6765,
+        "averagePct": 0.9064,
+        "amount": 198576598.0,
+        "leaders": [
+          {
+            "code": "605555",
+            "name": "德昌股份",
+            "price": 10.85,
+            "pct": 2.4551,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603355",
+            "name": "莱克电气",
+            "price": 36.69,
+            "pct": 0.9354,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603219",
+            "name": "富佳股份",
+            "price": 12.02,
+            "pct": 0.4177,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "605555",
+            "name": "德昌股份",
+            "price": 10.85,
+            "pct": 2.4551,
+            "amount": 20587146.0,
+            "tradeTime": "2026-12-09T09:42:35+08:00"
+          },
+          {
+            "code": "603355",
+            "name": "莱克电气",
+            "price": 36.69,
+            "pct": 0.9354,
+            "amount": 81267123.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603219",
+            "name": "富佳股份",
+            "price": 12.02,
+            "pct": 0.4177,
+            "amount": 5797359.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          },
+          {
+            "code": "603486",
+            "name": "科沃斯",
+            "price": 54.7,
+            "pct": -0.1825,
+            "amount": 90924970.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          }
+        ],
+        "visibleMemberCount": 4,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "rank": 23
+      },
+      {
+        "sector": "半导体设备",
+        "stockCount": 3,
+        "upCount": 2,
+        "upRatio": 0.6667,
+        "strongCount": 0,
+        "limitLikeCount": 0,
+        "medianPct": 1.1193,
+        "averagePct": 0.0893,
+        "amount": 207950559.0,
+        "leaders": [
+          {
+            "code": "603690",
+            "name": "至纯科技",
+            "price": 19.19,
+            "pct": 1.1597,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "003043",
+            "name": "华亚智能",
+            "price": 42.46,
+            "pct": 1.1193,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "600520",
+            "name": "三佳科技",
+            "price": 22.9,
+            "pct": -2.0111,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "members": [
+          {
+            "code": "603690",
+            "name": "至纯科技",
+            "price": 19.19,
+            "pct": 1.1597,
+            "amount": 46777875.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "003043",
+            "name": "华亚智能",
+            "price": 42.46,
+            "pct": 1.1193,
+            "amount": 22693497.0,
+            "tradeTime": "2026-12-09T09:42:33+08:00"
+          },
+          {
+            "code": "600520",
+            "name": "三佳科技",
+            "price": 22.9,
+            "pct": -2.0111,
+            "amount": 138479187.0,
+            "tradeTime": "2026-12-09T09:42:36+08:00"
+          }
+        ],
+        "visibleMemberCount": 3,
+        "tier": 2,
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "rank": 24
       }
     ],
     "watchCandidates": [
       {
-        "code": "002775",
-        "name": "文科股份",
-        "price": 2.39,
-        "pct": 0.8439,
-        "tradeTime": "2026-12-09T09:25:00+08:00",
-        "sector": "园林工程",
-        "tier": 2,
+        "code": "603320",
+        "name": "迪贝电气",
+        "price": 15.35,
+        "pct": 8.0986,
+        "tradeTime": "2026-12-09T09:42:37+08:00",
+        "sector": "电机制造",
+        "tier": 1,
         "sectorRank": 1,
-        "leaderRank": 2,
-        "researchReason": "园林工程：上涨广度 50%；强势股 1 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "evidenceMode": "盘中强势板块筛选"
-      },
-      {
-        "code": "603955",
-        "name": "灵动股份",
-        "price": 29.56,
-        "pct": 0.5784,
-        "tradeTime": "2026-12-09T09:28:59+08:00",
-        "sector": "园林工程",
-        "tier": 2,
-        "sectorRank": 1,
-        "leaderRank": 3,
-        "researchReason": "园林工程：上涨广度 50%；强势股 1 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
-        "evidenceMode": "盘中强势板块筛选"
-      },
-      {
-        "code": "601998",
-        "name": "中信银行",
-        "price": 9.32,
-        "pct": 0.7568,
-        "tradeTime": "2026-12-09T09:28:51+08:00",
-        "sector": "股份制银行",
-        "tier": 2,
-        "sectorRank": 2,
         "leaderRank": 1,
-        "researchReason": "股份制银行：上涨广度 86%；强势股 0 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "researchReason": "电机制造：上涨广度 84%；强势股 4 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
-        "code": "600036",
-        "name": "招商银行",
-        "price": 42.48,
-        "pct": 0.4968,
-        "tradeTime": "2026-12-09T09:28:57+08:00",
-        "sector": "股份制银行",
-        "tier": 2,
-        "sectorRank": 2,
+        "code": "600580",
+        "name": "卧龙电驱",
+        "price": 23.24,
+        "pct": 6.5566,
+        "tradeTime": "2026-12-09T09:42:33+08:00",
+        "sector": "电机制造",
+        "tier": 1,
+        "sectorRank": 1,
         "leaderRank": 2,
-        "researchReason": "股份制银行：上涨广度 86%；强势股 0 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "researchReason": "电机制造：上涨广度 84%；强势股 4 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
-        "code": "600000",
-        "name": "浦发银行",
-        "price": 10.32,
-        "pct": 0.4869,
-        "tradeTime": "2026-12-09T09:29:14+08:00",
-        "sector": "股份制银行",
-        "tier": 2,
-        "sectorRank": 2,
+        "code": "603370",
+        "name": "华新精科",
+        "price": 24.0,
+        "pct": 5.6803,
+        "tradeTime": "2026-12-09T09:42:37+08:00",
+        "sector": "电机制造",
+        "tier": 1,
+        "sectorRank": 1,
         "leaderRank": 3,
-        "researchReason": "股份制银行：上涨广度 86%；强势股 0 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "researchReason": "电机制造：上涨广度 84%；强势股 4 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
-        "code": "603138",
-        "name": "海量数据",
-        "price": 13.9,
-        "pct": 1.534,
-        "tradeTime": "2026-12-09T09:29:06+08:00",
+        "code": "003029",
+        "name": "吉大正元",
+        "price": 24.61,
+        "pct": 5.9862,
+        "tradeTime": "2026-12-09T09:42:36+08:00",
         "sector": "基础软件",
-        "tier": 2,
-        "sectorRank": 3,
+        "tier": 1,
+        "sectorRank": 2,
         "leaderRank": 1,
-        "researchReason": "基础软件：上涨广度 62%；强势股 0 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "researchReason": "基础软件：上涨广度 88%；强势股 2 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
         "code": "002212",
         "name": "天融信",
-        "price": 6.56,
-        "pct": 1.2346,
-        "tradeTime": "2026-12-09T09:25:00+08:00",
+        "price": 6.72,
+        "pct": 3.7037,
+        "tradeTime": "2026-12-09T09:42:36+08:00",
         "sector": "基础软件",
-        "tier": 2,
-        "sectorRank": 3,
+        "tier": 1,
+        "sectorRank": 2,
         "leaderRank": 2,
-        "researchReason": "基础软件：上涨广度 62%；强势股 0 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "researchReason": "基础软件：上涨广度 88%；强势股 2 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
         "code": "002439",
         "name": "启明星辰",
-        "price": 15.16,
-        "pct": 0.8649,
-        "tradeTime": "2026-12-09T09:25:00+08:00",
+        "price": 15.35,
+        "pct": 2.1291,
+        "tradeTime": "2026-12-09T09:42:33+08:00",
         "sector": "基础软件",
-        "tier": 2,
-        "sectorRank": 3,
+        "tier": 1,
+        "sectorRank": 2,
         "leaderRank": 3,
-        "researchReason": "基础软件：上涨广度 62%；强势股 0 只。",
-        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "researchReason": "基础软件：上涨广度 88%；强势股 2 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
-        "code": "601838",
-        "name": "成都银行",
-        "price": 21.39,
-        "pct": 0.8011,
-        "tradeTime": "2026-12-09T09:29:03+08:00",
-        "sector": "城商行",
+        "code": "605108",
+        "name": "同庆楼",
+        "price": 11.8,
+        "pct": 3.5088,
+        "tradeTime": "2026-12-09T09:42:37+08:00",
+        "sector": "餐饮",
+        "tier": 1,
+        "sectorRank": 3,
+        "leaderRank": 2,
+        "researchReason": "餐饮：上涨广度 67%；强势股 2 只。",
+        "nextSessionObservation": "下一交易日优先观察：开盘后看广度是否维持，不追高。",
+        "evidenceMode": "盘中强势板块筛选"
+      },
+      {
+        "code": "603040",
+        "name": "新坐标",
+        "price": 47.23,
+        "pct": 7.8311,
+        "tradeTime": "2026-12-09T09:42:35+08:00",
+        "sector": "底盘与发动机系统",
         "tier": 2,
         "sectorRank": 4,
         "leaderRank": 1,
-        "researchReason": "城商行：上涨广度 60%；强势股 0 只。",
+        "researchReason": "底盘与发动机系统：上涨广度 74%；强势股 6 只。",
         "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
-        "code": "601229",
-        "name": "上海银行",
-        "price": 8.34,
-        "pct": 0.6031,
-        "tradeTime": "2026-12-09T09:29:00+08:00",
-        "sector": "城商行",
+        "code": "603009",
+        "name": "北特科技",
+        "price": 71.23,
+        "pct": 5.2919,
+        "tradeTime": "2026-12-09T09:42:34+08:00",
+        "sector": "底盘与发动机系统",
         "tier": 2,
         "sectorRank": 4,
         "leaderRank": 2,
-        "researchReason": "城商行：上涨广度 60%；强势股 0 只。",
+        "researchReason": "底盘与发动机系统：上涨广度 74%；强势股 6 只。",
         "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "evidenceMode": "盘中强势板块筛选"
       },
       {
-        "code": "601169",
-        "name": "北京银行",
-        "price": 6.23,
-        "pct": 0.3221,
-        "tradeTime": "2026-12-09T09:28:51+08:00",
-        "sector": "城商行",
+        "code": "603305",
+        "name": "旭升集团",
+        "price": 12.28,
+        "pct": 5.137,
+        "tradeTime": "2026-12-09T09:42:35+08:00",
+        "sector": "底盘与发动机系统",
         "tier": 2,
         "sectorRank": 4,
         "leaderRank": 3,
-        "researchReason": "城商行：上涨广度 60%；强势股 0 只。",
+        "researchReason": "底盘与发动机系统：上涨广度 74%；强势股 6 只。",
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "evidenceMode": "盘中强势板块筛选"
+      },
+      {
+        "code": "600592",
+        "name": "龙溪股份",
+        "price": 15.18,
+        "pct": 4.6897,
+        "tradeTime": "2026-12-09T09:42:36+08:00",
+        "sector": "机械基础件",
+        "tier": 2,
+        "sectorRank": 5,
+        "leaderRank": 2,
+        "researchReason": "机械基础件：上涨广度 73%；强势股 6 只。",
+        "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
+        "evidenceMode": "盘中强势板块筛选"
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
+        "price": 53.3,
+        "pct": 4.1219,
+        "tradeTime": "2026-12-09T09:42:33+08:00",
+        "sector": "机械基础件",
+        "tier": 2,
+        "sectorRank": 5,
+        "leaderRank": 3,
+        "researchReason": "机械基础件：上涨广度 73%；强势股 6 只。",
         "nextSessionObservation": "下一交易日继续跟踪：若上涨广度扩大，再上调研究级别。",
         "evidenceMode": "盘中强势板块筛选"
       }
@@ -17563,12 +17353,12 @@
       "notice": "盘中只记录板块强度，不锁定下一交易日预测队列；收盘后会按最终广度、拥挤度和成交额生成并归档。",
       "sectors": [],
       "signalDate": "2026-12-09",
-      "generatedAt": "2026-12-09T09:29:16+08:00",
-      "quoteTradeTime": "2026-12-09T09:29:20+08:00",
+      "generatedAt": "2026-12-09T09:42:34+08:00",
+      "quoteTradeTime": "2026-12-09T09:42:38+08:00",
       "forecastFor": "盘中不锁定下一交易日"
     },
     "notice": "按板块上涨广度、强势股数量、涨幅中位数和成交额排序。下一交易日字段是研究观察，不是收益承诺或下单指令。",
-    "phase": "集合竞价 09:25",
+    "phase": "开盘15分钟 09:45",
     "archive": {
       "archived": false,
       "reason": "盘中快照仅更新当前面板；收盘后才写入每日历史与后验队列。"
@@ -17692,9 +17482,9 @@
   },
   "dailyResearchBrief": {
     "version": "research-institute-v1",
-    "generatedAt": "2026-12-09T09:29:23+08:00",
+    "generatedAt": "2026-12-09T09:42:40+08:00",
     "asOf": "2026-12-09",
-    "phase": "集合竞价 09:25",
+    "phase": "开盘15分钟 09:45",
     "headline": "先看市场许可，再看板块延续，最后核实个股",
     "summary": "研究所日报只输出可证伪的研究任务和数据边界；板块雷达才负责展示板块排序与样本。",
     "marketRegime": {
@@ -17703,20 +17493,20 @@
       "rule": "市场广度不足时不把板块强势直接转换为行动结论；只安排周一开盘后的确认观察。"
     },
     "marketSnapshot": {
-      "quoteCount": 2744,
+      "quoteCount": 2748,
       "quoteSource": "新浪财经公开行情（非L2）",
-      "quoteTradeTime": "2026-12-09T09:29:20+08:00",
-      "upRatio": 0.1622,
-      "medianPct": -0.3719,
-      "strongCount": 30,
-      "limitLikeCount": 6
+      "quoteTradeTime": "2026-12-09T09:42:38+08:00",
+      "upRatio": 0.2471,
+      "medianPct": -0.6098,
+      "strongCount": 88,
+      "limitLikeCount": 19
     },
     "tasks": [
       {
         "order": "01",
         "title": "先判市场，而不是先挑股票",
         "state": "偏弱，先做验证",
-        "detail": "最近快照上涨广度 16.2%，中位涨幅 -0.37%。市场广度不足时不把板块强势直接转换为行动结论；只安排周一开盘后的确认观察。"
+        "detail": "最近快照上涨广度 24.7%，中位涨幅 -0.61%。市场广度不足时不把板块强势直接转换为行动结论；只安排周一开盘后的确认观察。"
       },
       {
         "order": "02",
@@ -17737,7 +17527,7 @@
         "category": "市场结构",
         "status": "已接入",
         "weight": "结构主证据",
-        "note": "新浪财经公开行情（非L2）；样本 2,744 只。"
+        "note": "新浪财经公开行情（非L2）；样本 2,748 只。"
       },
       {
         "name": "板块广度与领涨股",
