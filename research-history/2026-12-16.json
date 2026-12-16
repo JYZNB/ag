@@ -1,8 +1,8 @@
 {
   "version": "research-institute-v1",
-  "generatedAt": "2026-12-16T11:35:00+08:00",
+  "generatedAt": "2026-12-16T12:59:05+08:00",
   "asOf": "2026-12-16",
-  "phase": "午间 11:30",
+  "phase": "午后开盘 13:00",
   "headline": "先看市场许可，再看板块延续，最后核实个股",
   "summary": "研究所日报只输出可证伪的研究任务和数据边界；板块雷达才负责展示板块排序与样本。",
   "marketRegime": {
@@ -13,7 +13,7 @@
   "marketSnapshot": {
     "quoteCount": 2748,
     "quoteSource": "新浪财经公开行情（非L2）",
-    "quoteTradeTime": "2026-12-16T11:34:54+08:00",
+    "quoteTradeTime": "2026-12-16T12:55:02+08:00",
     "upRatio": 0.3224,
     "medianPct": -0.522,
     "strongCount": 111,
