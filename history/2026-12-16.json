@@ -12869,8 +12869,8 @@
   },
   "intradayQuote": {
     "version": "intraday_quote_v1",
-    "capturedAt": "2026-12-16T12:58:59+08:00",
-    "phase": "午后开盘 13:00",
+    "capturedAt": "2026-12-17T09:24:21+08:00",
+    "phase": "集合竞价 09:25",
     "source": "tushare_rt",
     "candidateCodeCount": 36,
     "requestedCodeCount": 38,
@@ -12879,8 +12879,8 @@
     "brokerHoldingsNotice": "券商持仓核验不是当日记录；请以已登录券商页面为准。",
     "quotes": {}
   },
-  "phase": "盘前最终发布 08:55",
-  "publicSnapshotBuiltAt": "2026-12-17T08:51:41+08:00",
+  "phase": "集合竞价 09:25",
+  "publicSnapshotBuiltAt": "2026-12-17T09:24:30+08:00",
   "unifiedSwingModel": {
     "modelName": "磐石融合研究模型",
     "researchState": "每日板块强度已更新；历史模型作为验证层",
@@ -14112,7 +14112,7 @@
     "quoteTradeTime": "2026-12-16T16:30:00+08:00",
     "quoteSource": "新浪财经公开行情（非L2）",
     "quoteCount": 2748,
-    "state": "已生成当日强势板块档案",
+    "state": "本次刷新未获得可核验行情；保留最近可核验快照 2026-12-16。",
     "market": {
       "mainboardQuoteCount": 2748,
       "upRatio": 0.2227,
@@ -16934,7 +16934,7 @@
       "forecastFor": "盘中不锁定下一交易日"
     },
     "notice": "按板块上涨广度、强势股数量、涨幅中位数和成交额排序。下一交易日字段是研究观察，不是收益承诺或下单指令。",
-    "phase": "盘前最终发布 08:55",
+    "phase": "集合竞价 09:25",
     "archive": {
       "archived": false,
       "reason": "盘中快照仅更新当前面板；收盘后才写入每日历史与后验队列。"
@@ -17058,9 +17058,9 @@
   },
   "dailyResearchBrief": {
     "version": "research-institute-v1",
-    "generatedAt": "2026-12-17T08:51:41+08:00",
+    "generatedAt": "2026-12-17T09:24:29+08:00",
     "asOf": "2026-12-16",
-    "phase": "盘前最终发布 08:55",
+    "phase": "集合竞价 09:25",
     "headline": "先看市场许可，再看板块延续，最后核实个股",
     "summary": "研究所日报只输出可证伪的研究任务和数据边界；板块雷达才负责展示板块排序与样本。",
     "marketRegime": {
