@@ -5605,7 +5605,7 @@
   "forecastPerformance": {
     "version": "sector-forecast-performance-v1",
     "signalDate": "2026-12-15",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "measurement": "收盘档案端点收益；缺少目标日价格时不补算",
     "horizons": [
       1,
@@ -5624,25 +5624,28 @@
         "referencePrice": 10.82,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.012939
+          "1": 0.012939,
+          "3": -0.020333
         },
         "drawdowns": {
-          "1": 0.012939
+          "1": 0.012939,
+          "3": -0.020333
         },
         "maxUp": {
-          "1": 0.012939
+          "1": 0.012939,
+          "3": 0.012939
         },
-        "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：1.29%。"
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 3 个收盘档案：-2.03%。"
       },
       {
         "code": "603275",
@@ -5654,25 +5657,28 @@
         "referencePrice": 35.38,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.009893
+          "1": 0.009893,
+          "3": 0.003392
         },
         "drawdowns": {
-          "1": 0.009893
+          "1": 0.009893,
+          "3": 0.003392
         },
         "maxUp": {
-          "1": 0.009893
+          "1": 0.009893,
+          "3": 0.025438
         },
         "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：0.99%。"
+        "reviewNote": "已记录后 3 个收盘档案：0.34%。"
       },
       {
         "code": "603583",
@@ -5684,25 +5690,28 @@
         "referencePrice": 27.64,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.026773
+          "1": 0.026773,
+          "3": -0.007598
         },
         "drawdowns": {
-          "1": 0.026773
+          "1": 0.026773,
+          "3": -0.007598
         },
         "maxUp": {
-          "1": 0.026773
+          "1": 0.026773,
+          "3": 0.026773
         },
-        "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：2.68%。"
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 3 个收盘档案：-0.76%。"
       },
       {
         "code": "003043",
@@ -5714,25 +5723,28 @@
         "referencePrice": 42.78,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.021038
+          "1": 0.021038,
+          "3": 0.0
         },
         "drawdowns": {
-          "1": 0.021038
+          "1": 0.021038,
+          "3": 0.0
         },
         "maxUp": {
-          "1": 0.021038
+          "1": 0.021038,
+          "3": 0.021038
         },
-        "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：2.10%。"
+        "reviewStatus": "已验证负收益",
+        "reviewNote": "已记录后 3 个收盘档案：0.00%。"
       },
       {
         "code": "603690",
@@ -5744,25 +5756,28 @@
         "referencePrice": 19.05,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.054068
+          "1": 0.054068,
+          "3": 0.115486
         },
         "drawdowns": {
-          "1": 0.054068
+          "1": 0.054068,
+          "3": 0.014173
         },
         "maxUp": {
-          "1": 0.054068
+          "1": 0.054068,
+          "3": 0.115486
         },
         "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：5.41%。"
+        "reviewNote": "已记录后 3 个收盘档案：11.55%。"
       },
       {
         "code": "600520",
@@ -5774,25 +5789,28 @@
         "referencePrice": 21.85,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.007323
+          "1": -0.007323,
+          "3": -0.018764
         },
         "drawdowns": {
-          "1": -0.007323
+          "1": -0.007323,
+          "3": -0.018764
         },
         "maxUp": {
-          "1": -0.007323
+          "1": -0.007323,
+          "3": -0.007323
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-0.73%。"
+        "reviewNote": "已记录后 3 个收盘档案：-1.88%。"
       },
       {
         "code": "002895",
@@ -5804,25 +5822,28 @@
         "referencePrice": 34.76,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.005178
+          "1": -0.005178,
+          "3": -0.034522
         },
         "drawdowns": {
-          "1": -0.005178
+          "1": -0.005178,
+          "3": -0.03855
         },
         "maxUp": {
-          "1": -0.005178
+          "1": -0.005178,
+          "3": -0.005178
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-0.52%。"
+        "reviewNote": "已记录后 3 个收盘档案：-3.45%。"
       },
       {
         "code": "600096",
@@ -5834,25 +5855,28 @@
         "referencePrice": 27.68,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.01409
+          "1": -0.01409,
+          "3": -0.020231
         },
         "drawdowns": {
-          "1": -0.01409
+          "1": -0.01409,
+          "3": -0.020954
         },
         "maxUp": {
-          "1": -0.01409
+          "1": -0.01409,
+          "3": -0.01409
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-1.41%。"
+        "reviewNote": "已记录后 3 个收盘档案：-2.02%。"
       },
       {
         "code": "600141",
@@ -5864,25 +5888,28 @@
         "referencePrice": 21.61,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.009718
+          "1": -0.009718,
+          "3": -0.025914
         },
         "drawdowns": {
-          "1": -0.009718
+          "1": -0.009718,
+          "3": -0.025914
         },
         "maxUp": {
-          "1": -0.009718
+          "1": -0.009718,
+          "3": -0.009718
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-0.97%。"
+        "reviewNote": "已记录后 3 个收盘档案：-2.59%。"
       },
       {
         "code": "603344",
@@ -5894,25 +5921,28 @@
         "referencePrice": 18.93,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.001057
+          "1": -0.001057,
+          "3": -0.011094
         },
         "drawdowns": {
-          "1": -0.001057
+          "1": -0.001057,
+          "3": -0.011094
         },
         "maxUp": {
-          "1": -0.001057
+          "1": -0.001057,
+          "3": -0.001057
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-0.11%。"
+        "reviewNote": "已记录后 3 个收盘档案：-1.11%。"
       },
       {
         "code": "603728",
@@ -5924,25 +5954,28 @@
         "referencePrice": 54.95,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.100091
+          "1": 0.100091,
+          "3": 0.139945
         },
         "drawdowns": {
-          "1": 0.100091
+          "1": 0.100091,
+          "3": 0.100091
         },
         "maxUp": {
-          "1": 0.100091
+          "1": 0.100091,
+          "3": 0.210191
         },
         "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：10.01%。"
+        "reviewNote": "已记录后 3 个收盘档案：13.99%。"
       },
       {
         "code": "603109",
@@ -5954,25 +5987,28 @@
         "referencePrice": 17.09,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.028672
+          "1": -0.028672,
+          "3": 0.048566
         },
         "drawdowns": {
-          "1": -0.028672
+          "1": -0.028672,
+          "3": -0.046811
         },
         "maxUp": {
-          "1": -0.028672
+          "1": -0.028672,
+          "3": 0.048566
         },
-        "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-2.87%。"
+        "reviewStatus": "已验证正收益",
+        "reviewNote": "已记录后 3 个收盘档案：4.86%。"
       },
       {
         "code": "001331",
@@ -5984,25 +6020,28 @@
         "referencePrice": 28.5,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.015439
+          "1": -0.015439,
+          "3": -0.036491
         },
         "drawdowns": {
-          "1": -0.015439
+          "1": -0.015439,
+          "3": -0.036491
         },
         "maxUp": {
-          "1": -0.015439
+          "1": -0.015439,
+          "3": -0.015439
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-1.54%。"
+        "reviewNote": "已记录后 3 个收盘档案：-3.65%。"
       },
       {
         "code": "603393",
@@ -6014,25 +6053,28 @@
         "referencePrice": 22.18,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.01037
+          "1": -0.01037,
+          "3": 0.003607
         },
         "drawdowns": {
-          "1": -0.01037
+          "1": -0.01037,
+          "3": -0.017133
         },
         "maxUp": {
-          "1": -0.01037
+          "1": -0.01037,
+          "3": 0.003607
         },
-        "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-1.04%。"
+        "reviewStatus": "已验证正收益",
+        "reviewNote": "已记录后 3 个收盘档案：0.36%。"
       },
       {
         "code": "603318",
@@ -6044,25 +6086,28 @@
         "referencePrice": 7.7,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.057143
+          "1": -0.057143,
+          "3": -0.054545
         },
         "drawdowns": {
-          "1": -0.057143
+          "1": -0.057143,
+          "3": -0.062338
         },
         "maxUp": {
-          "1": -0.057143
+          "1": -0.057143,
+          "3": -0.054545
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-5.71%。"
+        "reviewNote": "已记录后 3 个收盘档案：-5.45%。"
       },
       {
         "code": "600206",
@@ -6074,25 +6119,28 @@
         "referencePrice": 41.97,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.008339
+          "1": -0.008339,
+          "3": -0.025256
         },
         "drawdowns": {
-          "1": -0.008339
+          "1": -0.008339,
+          "3": -0.025256
         },
         "maxUp": {
-          "1": -0.008339
+          "1": -0.008339,
+          "3": -0.008339
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-0.83%。"
+        "reviewNote": "已记录后 3 个收盘档案：-2.53%。"
       },
       {
         "code": "603991",
@@ -6104,25 +6152,28 @@
         "referencePrice": 136.0,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": -0.011029
+          "1": -0.011029,
+          "3": -0.073529
         },
         "drawdowns": {
-          "1": -0.011029
+          "1": -0.011029,
+          "3": -0.073529
         },
         "maxUp": {
-          "1": -0.011029
+          "1": -0.011029,
+          "3": -0.011029
         },
         "reviewStatus": "已验证负收益",
-        "reviewNote": "已记录后 1 个收盘档案：-1.10%。"
+        "reviewNote": "已记录后 3 个收盘档案：-7.35%。"
       },
       {
         "code": "002119",
@@ -6134,25 +6185,28 @@
         "referencePrice": 20.11,
         "signalDate": "2026-12-15",
         "availableHorizonDays": [
-          1
+          1,
+          3
         ],
         "pendingHorizonDays": [
-          3,
           5,
           10
         ],
         "missingHorizonDays": [],
         "returns": {
-          "1": 0.010443
+          "1": 0.010443,
+          "3": 0.090005
         },
         "drawdowns": {
-          "1": 0.010443
+          "1": 0.010443,
+          "3": -0.008951
         },
         "maxUp": {
-          "1": 0.010443
+          "1": 0.010443,
+          "3": 0.090005
         },
         "reviewStatus": "已验证正收益",
-        "reviewNote": "已记录后 1 个收盘档案：1.04%。"
+        "reviewNote": "已记录后 3 个收盘档案：9.00%。"
       }
     ]
   }
