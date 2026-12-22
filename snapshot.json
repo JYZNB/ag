@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:30:21+08:00",
+  "generatedAt": "2026-12-22T12:57:52+08:00",
   "latestDate": "2026-12-22",
   "modelName": "swing_quality_v31_clean_sizing_tilt_035_target_108",
   "formalVersion": "正式模型 V31",
@@ -12869,8 +12869,8 @@
   },
   "intradayQuote": {
     "version": "intraday_quote_v1",
-    "capturedAt": "2026-12-22T11:30:20+08:00",
-    "phase": "午间 11:30",
+    "capturedAt": "2026-12-22T12:57:52+08:00",
+    "phase": "午后开盘 13:00",
     "source": "tushare_rt",
     "candidateCodeCount": 36,
     "requestedCodeCount": 38,
@@ -12879,14 +12879,14 @@
     "brokerHoldingsNotice": "券商持仓核验不是当日记录；请以已登录券商页面为准。",
     "quotes": {}
   },
-  "phase": "午间 11:30",
-  "publicSnapshotBuiltAt": "2026-12-22T11:30:27+08:00",
+  "phase": "午后开盘 13:00",
+  "publicSnapshotBuiltAt": "2026-12-22T12:57:59+08:00",
   "unifiedSwingModel": {
     "modelName": "磐石融合研究模型",
     "researchState": "每日板块强度已更新；历史模型作为验证层",
     "productionReady": false,
     "latestDate": "2026-12-22",
-    "generatedAt": "2026-12-22T11:30:21+08:00",
+    "generatedAt": "2026-12-22T12:57:52+08:00",
     "horizonDays": [
       15,
       45
@@ -14108,8 +14108,8 @@
   "dailySectorResearch": {
     "version": "daily-sector-strength-v1",
     "asOf": "2026-12-22",
-    "capturedAt": "2026-12-22T11:30:21+08:00",
-    "quoteTradeTime": "2026-12-22T11:30:21+08:00",
+    "capturedAt": "2026-12-22T12:57:52+08:00",
+    "quoteTradeTime": "2026-12-22T11:35:57+08:00",
     "quoteSource": "新浪财经公开行情（非L2）",
     "quoteCount": 2748,
     "state": "已生成当日强势板块档案",
@@ -16401,7 +16401,7 @@
             "price": 13.13,
             "pct": 0.0,
             "amount": 0.0,
-            "tradeTime": "2026-12-22T11:30:14+08:00"
+            "tradeTime": "2026-12-22T11:35:44+08:00"
           },
           {
             "code": "600389",
@@ -17105,12 +17105,12 @@
       "notice": "盘中只记录板块强度，不锁定下一交易日预测队列；收盘后会按最终广度、拥挤度和成交额生成并归档。",
       "sectors": [],
       "signalDate": "2026-12-22",
-      "generatedAt": "2026-12-22T11:30:21+08:00",
-      "quoteTradeTime": "2026-12-22T11:30:21+08:00",
+      "generatedAt": "2026-12-22T12:57:52+08:00",
+      "quoteTradeTime": "2026-12-22T11:35:57+08:00",
       "forecastFor": "盘中不锁定下一交易日"
     },
     "notice": "按板块上涨广度、强势股数量、涨幅中位数和成交额排序。下一交易日字段是研究观察，不是收益承诺或下单指令。",
-    "phase": "午间 11:30",
+    "phase": "午后开盘 13:00",
     "archive": {
       "archived": false,
       "reason": "盘中快照仅更新当前面板；收盘后才写入每日历史与后验队列。"
@@ -17234,9 +17234,9 @@
   },
   "dailyResearchBrief": {
     "version": "research-institute-v1",
-    "generatedAt": "2026-12-22T11:30:27+08:00",
+    "generatedAt": "2026-12-22T12:57:59+08:00",
     "asOf": "2026-12-22",
-    "phase": "午间 11:30",
+    "phase": "午后开盘 13:00",
     "headline": "先看市场许可，再看板块延续，最后核实个股",
     "summary": "研究所日报只输出可证伪的研究任务和数据边界；板块雷达才负责展示板块排序与样本。",
     "marketRegime": {
@@ -17247,7 +17247,7 @@
     "marketSnapshot": {
       "quoteCount": 2748,
       "quoteSource": "新浪财经公开行情（非L2）",
-      "quoteTradeTime": "2026-12-22T11:30:21+08:00",
+      "quoteTradeTime": "2026-12-22T11:35:57+08:00",
       "upRatio": 0.2602,
       "medianPct": -0.6854,
       "strongCount": 91,
@@ -17676,7 +17676,7 @@
         "price": 83.26,
         "pnlValue": -288.0,
         "pnlPct": -0.017001180637544275,
-        "reviewPhase": "午间 11:30",
+        "reviewPhase": "午后开盘 13:00",
         "researchStatus": "实时数据不足，待复核",
         "riskLine": "下一交易日风险线待可靠实时数据确认",
         "firstTarget": "第一目标待可靠实时数据确认",
@@ -17694,7 +17694,7 @@
         "price": 37.63,
         "pnlValue": -1727.0499999999997,
         "pnlPct": -0.3145781914554512,
-        "reviewPhase": "午间 11:30",
+        "reviewPhase": "午后开盘 13:00",
         "researchStatus": "实时数据不足，待复核",
         "riskLine": "风险线待可靠实时数据确认",
         "firstTarget": "第一目标待可靠实时数据确认",
@@ -17712,7 +17712,7 @@
         "price": 2.75,
         "pnlValue": null,
         "pnlPct": null,
-        "reviewPhase": "午间 11:30",
+        "reviewPhase": "午后开盘 13:00",
         "researchStatus": "实时数据不足，待复核",
         "riskLine": "下一交易日风险线待可靠实时数据确认",
         "firstTarget": "第一目标待可靠实时数据确认",
@@ -17731,7 +17731,7 @@
       "costBasisComplete": false
     },
     "sourceUpdatedAt": "2026-07-13T13:51:52+08:00",
-    "quoteUpdatedAt": "2026-12-22T11:30:20+08:00",
+    "quoteUpdatedAt": "2026-12-22T12:57:52+08:00",
     "brokerHoldingsStatus": "stale_local_reference",
     "notice": "价格优先取 Tushare RT 行情；仓位数量、可卖数量仍来自本地参考文件，必须以已登录券商实际持仓为准。 有持仓成本未核验，组合盈亏不汇总显示。 券商持仓核验不是当日记录；请以已登录券商页面为准。"
   },
